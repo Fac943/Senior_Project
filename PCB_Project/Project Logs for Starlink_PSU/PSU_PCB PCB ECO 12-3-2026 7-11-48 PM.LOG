@@ -1,0 +1,506 @@
+Removed Pin From Net: NetName=NetC25_1 Pin=C25-1
+Removed Pin From Net: NetName=EXTERN_IN Pin=C25-2
+Removed Pin From Net: NetName=GND Pin=C26-2
+Removed Pin From Net: NetName=EXTERN_IN Pin=C27-1
+Removed Pin From Net: NetName=GND Pin=C28-2
+Removed Pin From Net: NetName=EXTERN_IN Pin=C29-1
+Removed Pin From Net: NetName=EXTERN_IN Pin=C30-1
+Removed Pin From Net: NetName=EXTERN_IN Pin=C31-1
+Removed Pin From Net: NetName=GND Pin=C31-2
+Removed Pin From Net: NetName=EXTERN_IN Pin=C32-1
+Removed Pin From Net: NetName=GND Pin=C32-2
+Removed Pin From Net: NetName=EXTERN_IN Pin=C33-1
+Removed Pin From Net: NetName=GND Pin=C33-2
+Removed Pin From Net: NetName=NetC34_1 Pin=C34-1
+Removed Pin From Net: NetName=GND Pin=C34-2
+Removed Pin From Net: NetName=NetC35_1 Pin=C35-1
+Removed Pin From Net: NetName=EXTERN_IN Pin=C35-2
+Removed Pin From Net: NetName=NetC36_1 Pin=C36-1
+Removed Pin From Net: NetName=GND Pin=C36-2
+Removed Pin From Net: NetName=NetC37_1 Pin=C37-1
+Removed Pin From Net: NetName=V\A\L\I\D\1\ Pin=U4-6
+Removed Pin From Net: NetName=V\A\L\I\D\2\ Pin=U4-7
+Removed Member From Class: ClassName=U_Power Path Member=C31
+Removed Member From Class: ClassName=U_Power Path Member=C32
+Removed Member From Class: ClassName=U_Power Path Member=C33
+Removed Member From Class: ClassName=U_Power Path Member=C34
+Removed Member From Class: ClassName=U_Power Path Member=C35
+Removed Member From Class: ClassName=U_Power Path Member=C36
+Removed Member From Class: ClassName=U_Power Path Member=C37
+Change Component Footprint: Designator=C25 Old Footprint=CAPC2013X94X50NL20T25 New Footprint=WCAP-ASLI_D10H10.5
+Change Footprint: Footprint Not Found CAP_EEHZS1V331P
+Change Component Footprint: Designator=C26 Old Footprint=FP-GRM21B-0_2-e0_2_0_7-IPC_A New Footprint=FP-C0805C-DN-MFG
+Change Component Footprint: Designator=C28 Old Footprint=FP-GRM21B-0_2-e0_2_0_7-IPC_A New Footprint=FP-C0805C-DN-MFG
+Change Component Footprint: Designator=C30 Old Footprint=FP-GRM21B-0_2-e0_2_0_7-IPC_A New Footprint=FP-C0805C-DN-MFG
+Change Component Footprint: Designator=C27 Old Footprint=FP-GRM21B-0_2-e0_2_0_7-IPC_A New Footprint=FP-GCJ31C-0_3-IPC_B
+Change Component Footprint: Designator=C29 Old Footprint=FP-GRM21B-0_2-e0_2_0_7-IPC_A New Footprint=FP-GCJ31C-0_3-IPC_B
+Change Component Footprint: Designator=R12 Old Footprint=FP-RNCP0603-IPC_A New Footprint=FP-ERA3A-IPC_C
+Change Component Footprint: Designator=R13 Old Footprint=FP-RNCP0603-IPC_A New Footprint=FP-ERA3A-IPC_C
+Change Component Comment : Designator=C25 Old Comment=08055C502KAT2A New Comment=865080657018
+Change Component Comment : Designator=C37 Old Comment=C0805C104K5RACTU New Comment=330uF/35V
+Change Component Comment : Designator=C30 Old Comment=GRM New Comment=C0805C104K5RACTU
+Change Component Comment : Designator=C26 Old Comment=GRM New Comment=C0805C563K5RACTU
+Change Component Comment : Designator=C28 Old Comment=GRM New Comment=C0805C563K5RACTU
+Change Component Comment : Designator=C27 Old Comment=GRM New Comment=GCJ31CR71H564KA01L
+Change Component Comment : Designator=C29 Old Comment=GRM New Comment=GCJ31CR71H564KA01L
+Change Component Comment : Designator=R12 Old Comment=RNCP0603FTD10K0 New Comment=ERA3AEB202V
+Change Component Comment : Designator=R13 Old Comment=RNCP0603FTD10K0 New Comment=ERA3AEB202V
+Change Component Designator: OldDesignator=C38 NewDesignator=C31
+Change Component Designator: OldDesignator=C39 NewDesignator=C32
+Change Component Designator: OldDesignator=C40 NewDesignator=C33
+Change Component Designator: OldDesignator=C41 NewDesignator=C34
+Change Component Designator: OldDesignator=C42 NewDesignator=C35
+Change Component Designator: OldDesignator=C43 NewDesignator=C36
+Change Component Designator: OldDesignator=C50 NewDesignator=C43
+Change Component Designator: OldDesignator=C58 NewDesignator=C51
+Change Component Designator: OldDesignator=C59 NewDesignator=C52
+Change Component Designator: OldDesignator=C60 NewDesignator=C54
+Change Component Designator: OldDesignator=C61 NewDesignator=C55
+Change Component Designator: OldDesignator=C62 NewDesignator=C53
+Change Component Designator: OldDesignator=C63 NewDesignator=C56
+Change Component Designator: OldDesignator=C64 NewDesignator=C57
+Change Component Designator: OldDesignator=C65 NewDesignator=C58
+Change Component Designator: OldDesignator=C66 NewDesignator=C59
+Change Component Designator: OldDesignator=C67 NewDesignator=C60
+Change Component Designator: OldDesignator=C68 NewDesignator=C61
+Change Component Designator: OldDesignator=C69 NewDesignator=C62
+Change Component Designator: OldDesignator=C70 NewDesignator=C63
+Change Component Designator: OldDesignator=C71 NewDesignator=C64
+Change Component Designator: OldDesignator=C73 NewDesignator=C66
+Change Component Designator: OldDesignator=C74 NewDesignator=C67
+Change Component Designator: OldDesignator=C75 NewDesignator=C68
+Change Component Designator: OldDesignator=C76 NewDesignator=C69
+Change Component Designator: OldDesignator=C77 NewDesignator=C70
+Change Component Designator: OldDesignator=C78 NewDesignator=C71
+Change Component Designator: OldDesignator=C79 NewDesignator=C72
+Change Component Designator: OldDesignator=R? NewDesignator=R19
+Change Component Designator: OldDesignator=R? NewDesignator=R20
+Change Managed Component Library Link : Designator=C25 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID=3F13A564-0E7D-446A-AA25-FE164F4FE387 New ItemGUID=955E656C-5A1B-48FF-A4A4-695A6212A0AB Old RevisionGUID=E125CCB4-A95E-499B-A0B2-013EDDC045C3 New RevisionGUID=07189F55-6498-45F1-940A-882F566C56A6
+Change Managed Component Library Link : Designator=C26 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID=549D4AD2-089A-4D70-AEAB-EFA2A2FD4E61 New ItemGUID=78D45025-64D7-4F5D-A148-3CB678F17F53 Old RevisionGUID=241FD4B8-333F-4A36-AA07-073890824A72 New RevisionGUID=FAFB60B5-B9E5-4EDB-9704-1AB350D158D4
+Change Managed Component Library Link : Designator=C27 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID=549D4AD2-089A-4D70-AEAB-EFA2A2FD4E61 New ItemGUID=6393A56D-8C15-4765-8DD6-3972E273BA89 Old RevisionGUID=241FD4B8-333F-4A36-AA07-073890824A72 New RevisionGUID=A667BF76-04CA-4BF2-AA97-144AD79767CD
+Change Managed Component Library Link : Designator=C28 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID=549D4AD2-089A-4D70-AEAB-EFA2A2FD4E61 New ItemGUID=78D45025-64D7-4F5D-A148-3CB678F17F53 Old RevisionGUID=241FD4B8-333F-4A36-AA07-073890824A72 New RevisionGUID=FAFB60B5-B9E5-4EDB-9704-1AB350D158D4
+Change Managed Component Library Link : Designator=C29 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID=549D4AD2-089A-4D70-AEAB-EFA2A2FD4E61 New ItemGUID=6393A56D-8C15-4765-8DD6-3972E273BA89 Old RevisionGUID=241FD4B8-333F-4A36-AA07-073890824A72 New RevisionGUID=A667BF76-04CA-4BF2-AA97-144AD79767CD
+Change Managed Component Library Link : Designator=C30 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID=549D4AD2-089A-4D70-AEAB-EFA2A2FD4E61 New ItemGUID=B91B1D43-35F9-4052-88B2-A331848DF858 Old RevisionGUID=241FD4B8-333F-4A36-AA07-073890824A72 New RevisionGUID=D4B48F47-C1CF-4A42-8D32-772F79B808E3
+Change Managed Component Library Link : Designator=R12 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID=7D4E4CD1-4761-467C-9A37-BFF22AAEBBCB New ItemGUID=13EF0EDB-11FF-4C4B-B1AF-7C611F79A60C Old RevisionGUID=143CD503-C41D-473A-943D-FD90C52BA64D New RevisionGUID=DCB302F4-37A0-4DDA-9639-50BA83787953
+Change Managed Component Library Link : Designator=R13 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID=7D4E4CD1-4761-467C-9A37-BFF22AAEBBCB New ItemGUID=13EF0EDB-11FF-4C4B-B1AF-7C611F79A60C Old RevisionGUID=143CD503-C41D-473A-943D-FD90C52BA64D New RevisionGUID=DCB302F4-37A0-4DDA-9639-50BA83787953
+Change Managed Component Library Link : Designator=C37 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID= Old ItemGUID=B91B1D43-35F9-4052-88B2-A331848DF858 New ItemGUID= Old RevisionGUID=D4B48F47-C1CF-4A42-8D32-772F79B808E3 New RevisionGUID=
+Change component parameters: Designator = "C27" ("C27"); Footprint = "FP-GRM21B-0_2-e0_2_0_7-IPC_A"; UniqueID = "\TKAODHVY\DMDKQLUK" ("\TKAODHVY\DMDKQLUK")
+Change component parameters: Designator = "C29" ("C29"); Footprint = "FP-GRM21B-0_2-e0_2_0_7-IPC_A"; UniqueID = "\TKAODHVY\UAIGMKXM" ("\TKAODHVY\UAIGMKXM")
+Change component parameters: Designator = "R12" ("R12"); Footprint = "FP-RNCP0603-IPC_A"; UniqueID = "\TKAODHVY\ASFOHZOD" ("\TKAODHVY\ASFOHZOD")
+Change component parameters (AddParameter): Name = "Case Code (Imperial)"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case Code (Metric)"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Construction"; Value = "Rectangular"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact Plating"; Value = "Tin"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Depth"; Value = "0.8mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "0.45mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Lead Free"; Value = "Lead Free"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Length"; Value = "1.6mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "155°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Power Dissipation"; Value = "100mW"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Military Standard"; Value = "Not"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mount"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Pins"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Terminations"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package Quantity"; Value = "5000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power Rating"; Value = "100mW"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Radiation Hardening"; Value = "No"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "REACH SVHC"; Value = "No SVHC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Resistance"; Value = "2kR"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Resistance Tolerance"; Value = "0.1%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Resistor Type"; Value = "Thin Film"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS Compliant"; Value = "Yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Series"; Value = "ERA-3A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "THIN FILM"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Temperature Coefficient"; Value = "25ppm/°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Termination"; Value = "SMD/SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "0.1%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating"; Value = "75V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating (DC)"; Value = "75V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Width"; Value = "0.8mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Working Voltage"; Value = "75V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R13" ("R13"); Footprint = "FP-RNCP0603-IPC_A"; UniqueID = "\TKAODHVY\ZMGQIMBG" ("\TKAODHVY\ZMGQIMBG")
+Change component parameters (AddParameter): Name = "Case Code (Imperial)"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case Code (Metric)"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Construction"; Value = "Rectangular"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact Plating"; Value = "Tin"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Depth"; Value = "0.8mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "0.45mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Lead Free"; Value = "Lead Free"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Length"; Value = "1.6mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "155°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Power Dissipation"; Value = "100mW"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Military Standard"; Value = "Not"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mount"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Pins"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Terminations"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package Quantity"; Value = "5000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power Rating"; Value = "100mW"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Radiation Hardening"; Value = "No"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "REACH SVHC"; Value = "No SVHC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Resistance"; Value = "2kR"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Resistance Tolerance"; Value = "0.1%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Resistor Type"; Value = "Thin Film"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS Compliant"; Value = "Yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Series"; Value = "ERA-3A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "THIN FILM"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Temperature Coefficient"; Value = "25ppm/°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Termination"; Value = "SMD/SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "0.1%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating"; Value = "75V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating (DC)"; Value = "75V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Width"; Value = "0.8mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Working Voltage"; Value = "75V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C25" ("C25"); Footprint = "CAPC2013X94X50NL20T25"; UniqueID = "\TKAODHVY\UKQZNIAL" ("\TKAODHVY\UKQZNIAL")
+Change component parameters (AddParameter): Name = "Capacitance"; Value = "220µF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "Radial"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Diameter"; Value = "10mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ESR (Equivalent Series Resistance)"; Value = "164.978mO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "10.5mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height - Seated (Max)"; Value = "10.4902mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Impedance"; Value = "230mO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Insulation Resistance"; Value = "454.545kO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leakage Current"; Value = "110µA"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Length"; Value = "10.5mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Life (Hours)"; Value = "2000hours"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "105°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mount"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Polarity"; Value = "Polar"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "REACH SVHC"; Value = "Unknown"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ripple Current"; Value = "650mA"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ripple Current (AC)"; Value = "650mA"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS"; Value = "Compliant"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "20%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating"; Value = "50V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating (DC)"; Value = "50V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Width"; Value = "10.3mm"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C26" ("C26"); Footprint = "FP-GRM21B-0_2-e0_2_0_7-IPC_A"; UniqueID = "\TKAODHVY\SRGTVIKA" ("\TKAODHVY\SRGTVIKA")
+Change component parameters (AddParameter): Name = "Automotive"; Value = "No"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Capacitance"; Value = "56,000 pF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Category"; Value = "Cap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "https://content.kemet.com/datasheets/KEM_C1003_C0G_SMD.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Device Class L1"; Value = "Passive Components"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Device Class L2"; Value = "Capacitors"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Device Class L3"; Value = "Ceramic Capacitors"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Digikey Description"; Value = "CAP CER 0.056UF 50V 10% X7R 0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "0.88mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ipc Land Pattern Name"; Value = "CAPC200125X78"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Lead Free"; Value = "Yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "KEMET"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number"; Value = "C0805C563K5RACTU"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Material"; Value = "Ceramic"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Description"; Value = "Cap Ceramic 0.056uF 50V X7R 10% SMD 0805 125°C Paper T/R"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Octopart"; Value = "https://octopart.com/c0805c563k5ractu-kemet-10470779"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "C0805C-DN"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS"; Value = "TRUE"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Temperature"; Value = "-55°C to +125°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Temperature Characteristic"; Value = "X7R"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Temperature Coefficient"; Value = "30ppm/°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Temperature Range High"; Value = "+125°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Temperature Range Low"; Value = "-55°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "0.1"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "56,000 pF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating"; Value = "50 V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C28" ("C28"); Footprint = "FP-GRM21B-0_2-e0_2_0_7-IPC_A"; UniqueID = "\TKAODHVY\TZYDWUVG" ("\TKAODHVY\TZYDWUVG")
+Change component parameters (AddParameter): Name = "Automotive"; Value = "No"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Capacitance"; Value = "56,000 pF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Category"; Value = "Cap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "https://content.kemet.com/datasheets/KEM_C1003_C0G_SMD.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Device Class L1"; Value = "Passive Components"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Device Class L2"; Value = "Capacitors"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Device Class L3"; Value = "Ceramic Capacitors"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Digikey Description"; Value = "CAP CER 0.056UF 50V 10% X7R 0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "0.88mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ipc Land Pattern Name"; Value = "CAPC200125X78"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Lead Free"; Value = "Yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "KEMET"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number"; Value = "C0805C563K5RACTU"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Material"; Value = "Ceramic"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Description"; Value = "Cap Ceramic 0.056uF 50V X7R 10% SMD 0805 125°C Paper T/R"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Octopart"; Value = "https://octopart.com/c0805c563k5ractu-kemet-10470779"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "C0805C-DN"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS"; Value = "TRUE"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Temperature"; Value = "-55°C to +125°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Temperature Characteristic"; Value = "X7R"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Temperature Coefficient"; Value = "30ppm/°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Temperature Range High"; Value = "+125°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Temperature Range Low"; Value = "-55°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "0.1"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "56,000 pF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating"; Value = "50 V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C30" ("C30"); Footprint = "FP-GRM21B-0_2-e0_2_0_7-IPC_A"; UniqueID = "\TKAODHVY\RVPRANGU" ("\TKAODHVY\RVPRANGU")
+Change component parameters (AddParameter): Name = "Automotive"; Value = "No"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Capacitance"; Value = "0.10 µF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Category"; Value = "Cap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "https://content.kemet.com/datasheets/KEM_C1003_C0G_SMD.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Device Class L1"; Value = "Passive Components"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Device Class L2"; Value = "Capacitors"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Device Class L3"; Value = "Ceramic Capacitors"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Digikey Description"; Value = "CAP CER 0.1UF 50V X7R 0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "0.88mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ipc Land Pattern Name"; Value = "CAPC200125X78"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Lead Free"; Value = "Yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "KEMET"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number"; Value = "C0805C104K5RACTU"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Material"; Value = "Ceramic"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Description"; Value = "Cap Ceramic 0.1uF 50V X7R 10% SMD 2.0 x 1.2 mm 125 C Paper T/R"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Octopart"; Value = "https://octopart.com/c0805c104k5ractu-kemet-143926"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "C0805C-DN"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS"; Value = "TRUE"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Temperature"; Value = "-55°C to +125°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Temperature Characteristic"; Value = "X7R"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Temperature Coefficient"; Value = "30ppm/°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Temperature Range High"; Value = "+125°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Temperature Range Low"; Value = "-55°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "0.1"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "0.10 µF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating"; Value = "50 V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C37" ("C37"); Footprint = "FP-C0805C-DN-MFG"; UniqueID = "\DHDRXUFD\WXLLCOER" ("\DHDRXUFD\WXLLCOER")
+Change component parameters (AddParameter): Name = "Availability"; Value = "In Stock"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/EEHZS1V331P/Panasonic/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Panasonic"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "EEHZS1V331P"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "RADIAL-2 Panasonic"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/EEHZS1V331P/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/EEHZS1V331P/Panasonic/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add component: Footprint Not Found CAP_EEHZS1V331P
+Add component: Footprint Not Found CAP_EEHZS1V331P
+Add component: Footprint Not Found CAP_EEHZS1V331P
+Add component: Footprint Not Found CAP_EEHZS1V331P
+Add component: Footprint Not Found CAP_EEHZS1V331P
+Add component: Footprint Not Found CAPC3216X190N
+Add component: Footprint Not Found CAP_C5750X7R1H106K230KB
+Add component: Footprint Not Found CAPC1608X87N
+Add component: Footprint Not Found CAPC2012X88N
+Add component: Footprint Not Found CAPC3216X180N
+Add component: Footprint Not Found CAPC3216X190N
+Add component: Footprint Not Found CAPC3216X190N
+Add component: Footprint Not Found CAPAE1030X1280N
+Add component: Footprint Not Found DIO_BAT46WJ,115
+Add component: Footprint Not Found DIO_BAT46WJ,115
+Add component: Footprint Not Found SMA_STM
+Add component: Footprint Not Found DESD3V3S1BL7B
+Add component: Footprint Not Found WE-HCF_2818
+Add component: Footprint Not Found QFN-38_UHF_LIT
+Add component: Footprint Not Found SIRA58ADPT1RE3
+Add component: Footprint Not Found SIRA58ADPT1RE3
+Add component: Footprint Not Found SIRA58ADPT1RE3
+Add component: Footprint Not Found KCS3
+Add component: Footprint Not Found RESC3116X60N
+Add component: Footprint Not Found RESC3116X60N
+Add component: Footprint Not Found RESC2012X55N
+Add component: Footprint Not Found RESC3116X60N
+Add component: Footprint Not Found RESC2012X50N
+Add component: Footprint Not Found RESC2012X50N
+Add component: Footprint Not Found RESC2012X55N
+Add component: Footprint Not Found RESC2012X50N
+Add component: Footprint Not Found RESC2012X55N
+Add component: Footprint Not Found RESC2012X55N
+Add component: Footprint Not Found RESC2012X50N
+Add component: Footprint Not Found WSK25122L000FEA
+Add component: Footprint Not Found LFCSP-UD (2x2)
+Added Pin To Net: NetName=EXTERN_IN Pin=C25-1
+Added Pin To Net: NetName=GND Pin=C25-2
+Added Pin To Net: NetName=NetC25_1 Pin=C26-2
+Added Pin To Net: NetName=NetC34_1 Pin=C27-1
+Added Pin To Net: NetName=NetC35_1 Pin=C28-2
+Added Pin To Net: NetName=NetC36_1 Pin=C29-1
+Added Pin To Net: NetName=NetC37_1 Pin=C30-1
+Added Pin To Net: NetName=DCDC_24V Pin=C37-1
+Add Pin To Net: Unknown Pin: Pin C38-1
+Add Pin To Net: Unknown Pin: Pin C38-2
+Add Pin To Net: Unknown Pin: Pin C39-1
+Add Pin To Net: Unknown Pin: Pin C39-2
+Add Pin To Net: Unknown Pin: Pin C40-1
+Add Pin To Net: Unknown Pin: Pin C40-2
+Add Pin To Net: Unknown Pin: Pin C41-1
+Add Pin To Net: Unknown Pin: Pin C41-2
+Add Pin To Net: Unknown Pin: Pin C42-1
+Add Pin To Net: Unknown Pin: Pin C42-2
+Add Pin To Net: Unknown Pin: Pin C45-1
+Add Pin To Net: Unknown Pin: Pin C48-2
+Add Pin To Net: Unknown Pin: Pin C49-1
+Add Pin To Net: Unknown Pin: Pin C50-1
+Add Pin To Net: Unknown Pin: Pin C65-1
+Add Pin To Net: Unknown Pin: Pin C65-2
+Add Pin To Net: Unknown Pin: Pin D2-1
+Add Pin To Net: Unknown Pin: Pin D2-2
+Add Pin To Net: Unknown Pin: Pin D3-1
+Add Pin To Net: Unknown Pin: Pin D3-2
+Add Pin To Net: Unknown Pin: Pin D5-1
+Add Pin To Net: Unknown Pin: Pin D5-2
+Add Pin To Net: Unknown Pin: Pin L2-1
+Add Pin To Net: Unknown Pin: Pin LTC1-2
+Add Pin To Net: Unknown Pin: Pin LTC1-3
+Add Pin To Net: Unknown Pin: Pin LTC1-4
+Add Pin To Net: Unknown Pin: Pin LTC1-5
+Add Pin To Net: Unknown Pin: Pin LTC1-6
+Add Pin To Net: Unknown Pin: Pin LTC1-7
+Add Pin To Net: Unknown Pin: Pin LTC1-8
+Add Pin To Net: Unknown Pin: Pin LTC1-9
+Add Pin To Net: Unknown Pin: Pin LTC1-10
+Add Pin To Net: Unknown Pin: Pin LTC1-11
+Add Pin To Net: Unknown Pin: Pin LTC1-12
+Add Pin To Net: Unknown Pin: Pin LTC1-13
+Add Pin To Net: Unknown Pin: Pin LTC1-14
+Add Pin To Net: Unknown Pin: Pin LTC1-15
+Add Pin To Net: Unknown Pin: Pin LTC1-16
+Add Pin To Net: Unknown Pin: Pin LTC1-17
+Add Pin To Net: Unknown Pin: Pin LTC1-18
+Add Pin To Net: Unknown Pin: Pin LTC1-19
+Add Pin To Net: Unknown Pin: Pin LTC1-20
+Add Pin To Net: Unknown Pin: Pin LTC1-21
+Add Pin To Net: Unknown Pin: Pin LTC1-22
+Add Pin To Net: Unknown Pin: Pin LTC1-23
+Add Pin To Net: Unknown Pin: Pin LTC1-24
+Add Pin To Net: Unknown Pin: Pin LTC1-25
+Add Pin To Net: Unknown Pin: Pin LTC1-26
+Add Pin To Net: Unknown Pin: Pin LTC1-27
+Add Pin To Net: Unknown Pin: Pin LTC1-28
+Add Pin To Net: Unknown Pin: Pin LTC1-29
+Add Pin To Net: Unknown Pin: Pin LTC1-30
+Add Pin To Net: Unknown Pin: Pin LTC1-31
+Add Pin To Net: Unknown Pin: Pin LTC1-32
+Add Pin To Net: Unknown Pin: Pin LTC1-33
+Add Pin To Net: Unknown Pin: Pin LTC1-34
+Add Pin To Net: Unknown Pin: Pin LTC1-35
+Add Pin To Net: Unknown Pin: Pin LTC1-36
+Add Pin To Net: Unknown Pin: Pin LTC1-37
+Add Pin To Net: Unknown Pin: Pin LTC1-38
+Add Pin To Net: Unknown Pin: Pin LTC1-39
+Add Pin To Net: Unknown Pin: Pin M1-1
+Add Pin To Net: Unknown Pin: Pin M1-2
+Add Pin To Net: Unknown Pin: Pin M1-3
+Add Pin To Net: Unknown Pin: Pin M1-4
+Add Pin To Net: Unknown Pin: Pin M1-5
+Add Pin To Net: Unknown Pin: Pin M1-6
+Add Pin To Net: Unknown Pin: Pin M1-7
+Add Pin To Net: Unknown Pin: Pin M1-8
+Add Pin To Net: Unknown Pin: Pin M1-9
+Add Pin To Net: Unknown Pin: Pin M1-10
+Add Pin To Net: Unknown Pin: Pin M1-11
+Add Pin To Net: Unknown Pin: Pin M3-1
+Add Pin To Net: Unknown Pin: Pin M3-2
+Add Pin To Net: Unknown Pin: Pin M3-3
+Add Pin To Net: Unknown Pin: Pin M3-4
+Add Pin To Net: Unknown Pin: Pin M3-5
+Add Pin To Net: Unknown Pin: Pin M3-6
+Add Pin To Net: Unknown Pin: Pin M3-7
+Add Pin To Net: Unknown Pin: Pin M3-8
+Add Pin To Net: Unknown Pin: Pin M3-9
+Add Pin To Net: Unknown Pin: Pin M3-10
+Add Pin To Net: Unknown Pin: Pin M3-11
+Add Pin To Net: Unknown Pin: Pin M4-1
+Add Pin To Net: Unknown Pin: Pin M4-2
+Add Pin To Net: Unknown Pin: Pin M4-3
+Add Pin To Net: Unknown Pin: Pin M4-4
+Add Pin To Net: Unknown Pin: Pin M4-5
+Add Pin To Net: Unknown Pin: Pin M4-6
+Add Pin To Net: Unknown Pin: Pin M4-7
+Add Pin To Net: Unknown Pin: Pin M4-8
+Add Pin To Net: Unknown Pin: Pin M4-9
+Add Pin To Net: Unknown Pin: Pin M4-10
+Add Pin To Net: Unknown Pin: Pin M4-11
+Add Pin To Net: Unknown Pin: Pin Q9-1
+Add Pin To Net: Unknown Pin: Pin Q9-2
+Add Pin To Net: Unknown Pin: Pin R21-1
+Add Pin To Net: Unknown Pin: Pin R21-2
+Add Pin To Net: Unknown Pin: Pin R22-1
+Add Pin To Net: Unknown Pin: Pin R22-2
+Add Pin To Net: Unknown Pin: Pin R23-2
+Add Pin To Net: Unknown Pin: Pin R24-1
+Add Pin To Net: Unknown Pin: Pin R26-1
+Add Pin To Net: Unknown Pin: Pin R26-2
+Add Pin To Net: Unknown Pin: Pin R27-1
+Add Pin To Net: Unknown Pin: Pin R27-2
+Add Pin To Net: Unknown Pin: Pin R28-1
+Add Pin To Net: Unknown Pin: Pin R28-2
+Add Pin To Net: Unknown Pin: Pin R29-1
+Add Pin To Net: Unknown Pin: Pin R30-1
+Add Pin To Net: Unknown Pin: Pin R30-2
+Add Pin To Net: Unknown Pin: Pin R31-1
+Add Pin To Net: Unknown Pin: Pin R31-2
+Add Pin To Net: Unknown Pin: Pin R32-E1
+Add Pin To Net: Unknown Pin: Pin R32-E2
+Add Pin To Net: Unknown Pin: Pin R32-I1
+Add Pin To Net: Unknown Pin: Pin R32-I2
+Add Pin To Net: Unknown Pin: Pin U3-1
+Add Pin To Net: Unknown Pin: Pin U3-3
+Add Pin To Net: Unknown Pin: Pin U3-4
+Add Pin To Net: Unknown Pin: Pin U3-6
+Add Pin To Net: Unknown Pin: Pin U3-7
+Change Net Name : Old Net Name=NetC25_1 New Net Name=NetC26_2
+Change Net Name : Old Net Name=NetC34_1 New Net Name=NetC27_1
+Change Net Name : Old Net Name=NetC35_1 New Net Name=NetC28_2
+Change Net Name : Old Net Name=NetC36_1 New Net Name=NetC29_1
+Change Net Name : Old Net Name=NetC37_1 New Net Name=NetC30_1
+Change Net Name : Old Net Name=NetC50_1 New Net Name=NetC43_1
+Change Net Name : Old Net Name=NetC50_2 New Net Name=NetC43_2
+Change Net Name : Old Net Name=NetC64_2 New Net Name=NetC57_2
+Added Pin To Net: NetName=NetC44_1 Pin=Q10-2
+Added Pin To Net: NetName=NetC44_1 Pin=U5-18
+Added Net: Name=NetC44_1
+Added Pin To Net: NetName=NetC44_2 Pin=U5-20
+Added Net: Name=NetC44_2
+Added Pin To Net: NetName=NetC45_2 Pin=U5-17
+Added Net: Name=NetC45_2
+Added Pin To Net: NetName=NetC46_1 Pin=U5-11
+Added Net: Name=NetC46_1
+Added Pin To Net: NetName=NetC46_2 Pin=U5-10
+Added Net: Name=NetC46_2
+Added Net: Name=NetC47_1
+Added Pin To Net: NetName=NetC48_1 Pin=U5-14
+Added Net: Name=NetC48_1
+Added Pin To Net: NetName=NetC49_2 Pin=U5-5
+Added Net: Name=NetC49_2
+Added Pin To Net: NetName=NetC50_2 Pin=U5-7
+Added Net: Name=NetC50_2
+Added Member To Class: ClassName=U_DC_Boost Member=Component C37 330uF/35V
+Add Class Member: Failed to add class member : Component C38 330uF/35V
+Add Class Member: Failed to add class member : Component C39 330uF/35V
+Add Class Member: Failed to add class member : Component C40 330uF/35V
+Add Class Member: Failed to add class member : Component C41 330uF/35V
+Add Class Member: Failed to add class member : Component C42 330uF/35V
+Add Class Member: Failed to add class member : Component C44 470nF/50V
+Add Class Member: Failed to add class member : Component C45 10uF/50V
+Add Class Member: Failed to add class member : Component C46 270pF/50V
+Add Class Member: Failed to add class member : Component C47 120nF/50V
+Add Class Member: Failed to add class member : Component C48 2.2uF/25V
+Add Class Member: Failed to add class member : Component C49 470nF/50V
+Add Class Member: Failed to add class member : Component C50 470nF/50V
+Add Class Member: Failed to add class member : Component C65 B40940A8127M000
+Add Class Member: Failed to add class member : Component D2 BAT46WJ,115
+Add Class Member: Failed to add class member : Component D3 BAT46WJ,115
+Add Class Member: Failed to add class member : Component D4 STPS1H100A
+Add Class Member: Failed to add class member : Component D5 1N4448HLP-7
+Add Class Member: Failed to add class member : Component L2 4.7u
+Add Class Member: Failed to add class member : Component LTC1 LTC4015EUHF#PBF
+Add Class Member: Failed to add class member : Component M1 SIRA58ADP-T1-RE3
+Add Class Member: Failed to add class member : Component M3 SIRA58ADP-T1-RE3
+Add Class Member: Failed to add class member : Component M4 SIRA58ADP-T1-RE3
+Add Class Member: Failed to add class member : Component Q9 CSD18533KCS
+Added Member To Class: ClassName=U_DC_Boost Member=Component R19 CRCW0805100RFKEA
+Add Class Member: Failed to add class member : Component R21 0
+Add Class Member: Failed to add class member : Component R22 0
+Add Class Member: Failed to add class member : Component R23 39k
+Add Class Member: Failed to add class member : Component R24 3
+Add Class Member: Failed to add class member : Component R25 19.1k
+Add Class Member: Failed to add class member : Component R26 0
+Add Class Member: Failed to add class member : Component R27 49.9k
+Add Class Member: Failed to add class member : Component R28 36.5k
+Add Class Member: Failed to add class member : Component R29 2.05k
+Add Class Member: Failed to add class member : Component R30 5.76k
+Add Class Member: Failed to add class member : Component R31 118k
+Add Class Member: Failed to add class member : Component R32 WSK25122L000FEA
+Add Class Member: Failed to add class member : Component U3 3.3V, 200mA LDO
