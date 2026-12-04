@@ -1,6 +1,6 @@
-Record=TopLevelDocument|FileName=PSU_Top.SchDoc|SheetNumber=1
-Record=SheetSymbol|SourceDocument=PSU_Top.SchDoc|Designator=U_Charger|SchDesignator=U_Charger|FileName=Charger.SchDoc|SheetNumber=6|SymbolType=Normal|RawFileName=Charger.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
-Record=SheetSymbol|SourceDocument=PSU_Top.SchDoc|Designator=U_DC_Boost|SchDesignator=U_DC_Boost|FileName=DC_Boost.SchDoc|SheetNumber=5|SymbolType=Normal|RawFileName=DC_Boost.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
-Record=SheetSymbol|SourceDocument=PSU_Top.SchDoc|Designator=U_LV_Conversion|SchDesignator=U_LV_Conversion|FileName=LV_Conversion.SchDoc|SheetNumber=3|SymbolType=Normal|RawFileName=LV_Conversion.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
-Record=SheetSymbol|SourceDocument=PSU_Top.SchDoc|Designator=U_MCU|SchDesignator=U_MCU|FileName=MCU.SchDoc|SheetNumber=2|SymbolType=Normal|RawFileName=MCU.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
-Record=SheetSymbol|SourceDocument=PSU_Top.SchDoc|Designator=U_Power Path|SchDesignator=U_Power Path|FileName=Power Path.SchDoc|SheetNumber=4|SymbolType=Normal|RawFileName=Power Path.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=TopLevelDocument|FileName=Charger.SchDoc|SheetNumber=4
+Record=NoMainPathDocument|SourceDocument=Charger.SchDoc|FileName=DC_Boost.SchDoc|SheetNumber=6
+Record=NoMainPathDocument|SourceDocument=Charger.SchDoc|FileName=DC_Boost.SchDoc|SheetNumber=5
+Record=NoMainPathDocument|SourceDocument=Charger.SchDoc|FileName=LV_Conversion.SchDoc|SheetNumber=2
+Record=NoMainPathDocument|SourceDocument=Charger.SchDoc|FileName=MCU.SchDoc|SheetNumber=1
+Record=NoMainPathDocument|SourceDocument=Charger.SchDoc|FileName=Power Path.SchDoc|SheetNumber=3
