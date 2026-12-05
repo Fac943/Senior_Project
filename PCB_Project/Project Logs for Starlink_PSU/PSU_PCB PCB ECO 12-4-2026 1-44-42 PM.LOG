@@ -1,0 +1,231 @@
+Removed Pin From Net: NetName=COMP_AB Pin=C53-1
+Removed Pin From Net: NetName=NetC53_2 Pin=C53-2
+Removed Pin From Net: NetName=NetC53_2 Pin=C54-2
+Removed Pin From Net: NetName=SS_AB Pin=C57-2
+Removed Member From Class: ClassName=U_DC_Boost Member=C51
+Removed Member From Class: ClassName=U_DC_Boost Member=C52
+Removed Member From Class: ClassName=U_Charger Member=C53
+Removed Member From Class: ClassName=U_DC_Boost Member=C53
+Removed Member From Class: ClassName=U_Charger Member=C54
+Removed Member From Class: ClassName=U_DC_Boost Member=C54
+Removed Member From Class: ClassName=U_Charger Member=C55
+Removed Member From Class: ClassName=U_DC_Boost Member=C55
+Removed Member From Class: ClassName=U_Charger Member=C56
+Removed Member From Class: ClassName=U_DC_Boost Member=C56
+Removed Member From Class: ClassName=U_Charger Member=C57
+Removed Member From Class: ClassName=U_DC_Boost Member=C57
+Removed Member From Class: ClassName=U_Charger Member=C72
+Removed Member From Class: ClassName=U_Charger Member=R34
+Removed Member From Class: ClassName=U_DC_Boost Member=R101
+Removed Member From Class: ClassName=U_DC_Boost Member=R102
+Change Component Designator: OldDesignator=C31 NewDesignator=C40
+Change Component Designator: OldDesignator=C32 NewDesignator=C41
+Change Component Designator: OldDesignator=C33 NewDesignator=C42
+Change Component Designator: OldDesignator=C34 NewDesignator=C43
+Change Component Designator: OldDesignator=C35 NewDesignator=C44
+Change Component Designator: OldDesignator=C36 NewDesignator=C46
+Change Component Designator: OldDesignator=C37 NewDesignator=C50
+Change Component Designator: OldDesignator=C38 NewDesignator=C53
+Change Component Designator: OldDesignator=C39 NewDesignator=C54
+Change Component Designator: OldDesignator=C40 NewDesignator=C55
+Change Component Designator: OldDesignator=C41 NewDesignator=C56
+Change Component Designator: OldDesignator=C42 NewDesignator=C57
+Change Component Designator: OldDesignator=C43 NewDesignator=C58
+Change Component Designator: OldDesignator=C44 NewDesignator=C59
+Change Component Designator: OldDesignator=C45 NewDesignator=C51
+Change Component Designator: OldDesignator=C50 NewDesignator=C60
+Change Component Designator: OldDesignator=C51 NewDesignator=C31
+Change Component Designator: OldDesignator=C52 NewDesignator=C32
+Change Component Designator: OldDesignator=C52 NewDesignator=C62
+Change Component Designator: OldDesignator=C53 NewDesignator=C33
+Change Component Designator: OldDesignator=C54 NewDesignator=C34
+Change Component Designator: OldDesignator=C55 NewDesignator=C35
+Change Component Designator: OldDesignator=C55 NewDesignator=C65
+Change Component Designator: OldDesignator=C56 NewDesignator=C36
+Change Component Designator: OldDesignator=C57 NewDesignator=C37
+Change Component Designator: OldDesignator=C58 NewDesignator=C38
+Change Component Designator: OldDesignator=C59 NewDesignator=C39
+Change Component Designator: OldDesignator=C67 NewDesignator=C47
+Change Component Designator: OldDesignator=C68 NewDesignator=C48
+Change Component Designator: OldDesignator=C69 NewDesignator=C49
+Change Component Designator: OldDesignator=C72 NewDesignator=C52
+Change Component Designator: OldDesignator=D4 NewDesignator=D5
+Change Component Designator: OldDesignator=F? NewDesignator=F1
+Change Component Designator: OldDesignator=L? NewDesignator=L3
+Change Component Designator: OldDesignator=Q9 NewDesignator=Q12
+Change Component Designator: OldDesignator=Q10 NewDesignator=Q13
+Change Component Designator: OldDesignator=Q? NewDesignator=Q9
+Change Component Designator: OldDesignator=Q? NewDesignator=Q10
+Change Component Designator: OldDesignator=Q? NewDesignator=Q11
+Change Component Designator: OldDesignator=R18 NewDesignator=R27
+Change Component Designator: OldDesignator=R20 NewDesignator=R21
+Change Component Designator: OldDesignator=R21 NewDesignator=R30
+Change Component Designator: OldDesignator=R22 NewDesignator=R31
+Change Component Designator: OldDesignator=R23 NewDesignator=R32
+Change Component Designator: OldDesignator=R24 NewDesignator=R33
+Change Component Designator: OldDesignator=R25 NewDesignator=R34
+Change Component Designator: OldDesignator=R26 NewDesignator=R35
+Change Component Designator: OldDesignator=R27 NewDesignator=R36
+Change Component Designator: OldDesignator=R28 NewDesignator=R37
+Change Component Designator: OldDesignator=R29 NewDesignator=R38
+Change Component Designator: OldDesignator=R30 NewDesignator=R39
+Change Component Designator: OldDesignator=R31 NewDesignator=R40
+Change Component Designator: OldDesignator=R33 NewDesignator=R22
+Change Component Designator: OldDesignator=R34 NewDesignator=R20
+Change Component Designator: OldDesignator=R35 NewDesignator=R23
+Change Component Designator: OldDesignator=R36 NewDesignator=R24
+Change Component Designator: OldDesignator=R39 NewDesignator=R25
+Change Component Designator: OldDesignator=R40 NewDesignator=R26
+Change Component Designator: OldDesignator=R101 NewDesignator=R28
+Change Component Designator: OldDesignator=R102 NewDesignator=R29
+Change Component Designator: OldDesignator=U5 NewDesignator=U6
+Add component: Footprint Not Found CAPAE1030X1280N
+Add component: Footprint Not Found CAPC3216X190N
+Add component: Footprint Not Found CAPC1608X87N
+Add component: Footprint Not Found CAPC2012X88N
+Add component: Footprint Not Found CAPC3216X190N
+Add component: Footprint Not Found CAPC3216X190N
+Add component: Footprint Not Found DIO_BAT46WJ,115
+Add component: Footprint Not Found DIO_BAT46WJ,115
+Add component: Footprint Not Found DESD3V3S1BL7B
+Add component: Footprint Not Found SIRA58ADPT1RE3
+Add component: Footprint Not Found WSK25122L000FEA
+Add component: Footprint Not Found LFCSP-UD (2x2)
+Add component: Footprint Not Found QFN-38_UHF_LIT
+Added Pin To Net: NetName=CCREFP Pin=C33-1
+Added Pin To Net: NetName=CCREFM Pin=C33-2
+Added Pin To Net: NetName=GND Pin=C34-2
+Add Pin To Net: Unknown Pin: Pin C45-1
+Add Pin To Net: Unknown Pin: Pin C45-2
+Add Pin To Net: Unknown Pin: Pin C61-1
+Add Pin To Net: Unknown Pin: Pin C63-1
+Add Pin To Net: Unknown Pin: Pin C63-2
+Add Pin To Net: Unknown Pin: Pin C64-2
+Add Pin To Net: Unknown Pin: Pin C66-1
+Add Pin To Net: Unknown Pin: Pin C67-1
+Add Pin To Net: Unknown Pin: Pin C67-2
+Add Pin To Net: Unknown Pin: Pin D2-1
+Add Pin To Net: Unknown Pin: Pin D2-2
+Add Pin To Net: Unknown Pin: Pin D3-1
+Add Pin To Net: Unknown Pin: Pin D3-2
+Add Pin To Net: Unknown Pin: Pin D4-1
+Add Pin To Net: Unknown Pin: Pin D4-2
+Add Pin To Net: Unknown Pin: Pin M1-1
+Add Pin To Net: Unknown Pin: Pin M1-2
+Add Pin To Net: Unknown Pin: Pin M1-3
+Add Pin To Net: Unknown Pin: Pin M1-4
+Add Pin To Net: Unknown Pin: Pin M1-5
+Add Pin To Net: Unknown Pin: Pin M1-6
+Add Pin To Net: Unknown Pin: Pin M1-7
+Add Pin To Net: Unknown Pin: Pin M1-8
+Add Pin To Net: Unknown Pin: Pin M1-9
+Add Pin To Net: Unknown Pin: Pin M1-10
+Add Pin To Net: Unknown Pin: Pin M1-11
+Added Pin To Net: NetName=TG Pin=Q10-4
+Added Pin To Net: NetName=GND Pin=Q11-1
+Added Pin To Net: NetName=GND Pin=Q11-2
+Added Pin To Net: NetName=GND Pin=Q11-3
+Added Pin To Net: NetName=BG Pin=Q11-4
+Added Pin To Net: NetName=SW Pin=Q11-5
+Added Pin To Net: NetName=SW Pin=Q11-6
+Added Pin To Net: NetName=SW Pin=Q11-7
+Added Pin To Net: NetName=SW Pin=Q11-8
+Added Pin To Net: NetName=SW Pin=Q11-9
+Added Pin To Net: NetName=SW Pin=Q11-10
+Added Pin To Net: NetName=SW Pin=Q11-11
+Add Pin To Net: Unknown Pin: Pin R18-E1
+Add Pin To Net: Unknown Pin: Pin R18-E2
+Add Pin To Net: Unknown Pin: Pin R18-I1
+Add Pin To Net: Unknown Pin: Pin R18-I2
+Add Pin To Net: Unknown Pin: Pin U3-1
+Add Pin To Net: Unknown Pin: Pin U3-3
+Add Pin To Net: Unknown Pin: Pin U3-4
+Add Pin To Net: Unknown Pin: Pin U3-6
+Add Pin To Net: Unknown Pin: Pin U3-7
+Add Pin To Net: Unknown Pin: Pin U5-2
+Add Pin To Net: Unknown Pin: Pin U5-3
+Add Pin To Net: Unknown Pin: Pin U5-4
+Add Pin To Net: Unknown Pin: Pin U5-5
+Add Pin To Net: Unknown Pin: Pin U5-6
+Add Pin To Net: Unknown Pin: Pin U5-7
+Add Pin To Net: Unknown Pin: Pin U5-8
+Add Pin To Net: Unknown Pin: Pin U5-9
+Add Pin To Net: Unknown Pin: Pin U5-10
+Add Pin To Net: Unknown Pin: Pin U5-11
+Add Pin To Net: Unknown Pin: Pin U5-12
+Add Pin To Net: Unknown Pin: Pin U5-13
+Add Pin To Net: Unknown Pin: Pin U5-14
+Add Pin To Net: Unknown Pin: Pin U5-15
+Add Pin To Net: Unknown Pin: Pin U5-16
+Add Pin To Net: Unknown Pin: Pin U5-17
+Add Pin To Net: Unknown Pin: Pin U5-18
+Add Pin To Net: Unknown Pin: Pin U5-19
+Add Pin To Net: Unknown Pin: Pin U5-20
+Add Pin To Net: Unknown Pin: Pin U5-21
+Add Pin To Net: Unknown Pin: Pin U5-22
+Add Pin To Net: Unknown Pin: Pin U5-23
+Add Pin To Net: Unknown Pin: Pin U5-24
+Add Pin To Net: Unknown Pin: Pin U5-25
+Add Pin To Net: Unknown Pin: Pin U5-26
+Add Pin To Net: Unknown Pin: Pin U5-27
+Add Pin To Net: Unknown Pin: Pin U5-28
+Add Pin To Net: Unknown Pin: Pin U5-29
+Add Pin To Net: Unknown Pin: Pin U5-30
+Add Pin To Net: Unknown Pin: Pin U5-31
+Add Pin To Net: Unknown Pin: Pin U5-32
+Add Pin To Net: Unknown Pin: Pin U5-33
+Add Pin To Net: Unknown Pin: Pin U5-34
+Add Pin To Net: Unknown Pin: Pin U5-35
+Add Pin To Net: Unknown Pin: Pin U5-36
+Add Pin To Net: Unknown Pin: Pin U5-37
+Add Pin To Net: Unknown Pin: Pin U5-38
+Add Pin To Net: Unknown Pin: Pin U5-39
+Change Net Name : Old Net Name=NetC50_1 New Net Name=NetC60_1
+Change Net Name : Old Net Name=NetC50_2 New Net Name=NetC60_2
+Change Net Name : Old Net Name=NetC52_2 New Net Name=NetC62_2
+Change Net Name : Old Net Name=NetC53_2 New Net Name=NetC63_2
+Change Net Name : Old Net Name=NetL?_1 New Net Name=NetL3_1
+Change Net Name : Old Net Name=NetQ9_4 New Net Name=NetQ12_4
+Change Net Name : Old Net Name=NetQ10_4 New Net Name=NetQ13_4
+Change Net Name : Old Net Name=NetR21_1 New Net Name=NetR30_1
+Change Net Name : Old Net Name=NetR22_1 New Net Name=NetR31_1
+Change Net Name : Old Net Name=NetR26_2 New Net Name=NetR35_2
+Change Net Name : Old Net Name=NetR28_2 New Net Name=NetR37_2
+Change Net Name : Old Net Name=NetR31_2 New Net Name=NetR40_2
+Added Pin To Net: NetName=NetC37_2 Pin=C37-2
+Added Pin To Net: NetName=NetC37_2 Pin=R19-1
+Added Net: Name=NetC37_2
+Added Pin To Net: NetName=NetC61_2 Pin=D5-1
+Added Pin To Net: NetName=NetC61_2 Pin=U6-20
+Added Net: Name=NetC61_2
+Added Pin To Net: NetName=NetC64_1 Pin=R34-2
+Added Net: Name=NetC64_1
+Added Pin To Net: NetName=NetC66_2 Pin=R33-2
+Added Pin To Net: NetName=NetC66_2 Pin=U6-5
+Added Net: Name=NetC66_2
+Added Member To Class: ClassName=U_Charger Member=Component C40 Capacitor
+Added Member To Class: ClassName=U_Charger Member=Component C41 Capacitor
+Added Member To Class: ClassName=U_Charger Member=Component C42 Capacitor
+Added Member To Class: ClassName=U_Charger Member=Component C43 Capacitor
+Added Member To Class: ClassName=U_Charger Member=Component C44 Capacitor
+Added Member To Class: ClassName=U_Charger Member=Component C46 Capacitor
+Added Member To Class: ClassName=U_Charger Member=Component C50 Capacitor
+Add Class Member: Failed to add class member : Component C61 470nF/50V
+Added Member To Class: ClassName=U_DC_Boost Member=Component C62 10uF/50V
+Add Class Member: Failed to add class member : Component C63 270pF/50V
+Add Class Member: Failed to add class member : Component C64 120nF/50V
+Added Member To Class: ClassName=U_DC_Boost Member=Component C65 2.2uF/25V
+Add Class Member: Failed to add class member : Component C66 470nF/50V
+Add Class Member: Failed to add class member : Component C67 470nF/50V
+Add Class Member: Failed to add class member : Component D2 BAT46WJ,115
+Add Class Member: Failed to add class member : Component D3 BAT46WJ,115
+Add Class Member: Failed to add class member : Component D4 1N4448HLP-7
+Add Class Member: Failed to add class member : Component M1 SIRA58ADP-T1-RE3
+Added Member To Class: ClassName=U_Charger Member=Component Q10 SI7155DP-T1-GE3
+Added Member To Class: ClassName=U_Charger Member=Component Q11 SI7155DP-T1-GE3
+Add Class Member: Failed to add class member : Component R18 WSK25122L000FEA
+Added Member To Class: ClassName=U_Charger Member=Component R21 RC1206FR-0710KL
+Added Member To Class: ClassName=U_DC_Boost Member=Component R37 36.5k
+Added Member To Class: ClassName=U_DC_Boost Member=Component R38 2.05k
+Add Class Member: Failed to add class member : Component U3 3.3V, 200mA LDO
+Add Class Member: Failed to add class member : Component U5 LTC4015EUHF#PBF

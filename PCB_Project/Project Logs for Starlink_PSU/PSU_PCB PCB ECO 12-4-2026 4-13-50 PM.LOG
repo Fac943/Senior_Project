@@ -1,0 +1,83 @@
+Added Component: Designator=D?(DESD3V3S1BL7B)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "1N4448HLP-7"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/1n4448hlp-7/diodes-incorporated?region=nac"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://www.diodes.com//assets/Datasheets/ds30590.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Diodes Incorporated"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "1N4448HLP-7"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "621-1N4448HLP-7"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/1N4448HLP-7?qs=rGAXPo9uwV1%2FIZ6Y1JVMRg%3D%3D"; VariantName = "[No Variations]"
+Added Component: Designator=D?(SODFL2512X80N)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "BAT46WJ,115"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/bat46wj115/nexperia.html?utm_currency=USD&region=nac"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://assets.nexperia.com/documents/data-sheet/BAT46WJ.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0.8mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Nexperia"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "BAT46WJ,115"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "771-BAT46WJ115"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Nexperia/BAT46WJ115?qs=0kdNCY%252BdvEBTfZilQVwWsg%3D%3D"; VariantName = "[No Variations]"
+Added Component: Designator=D?(SODFL2512X80N)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "BAT46WJ,115"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/bat46wj115/nexperia.html?utm_currency=USD&region=nac"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://assets.nexperia.com/documents/data-sheet/BAT46WJ.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0.8mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Nexperia"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "BAT46WJ,115"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "771-BAT46WJ115"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Nexperia/BAT46WJ115?qs=0kdNCY%252BdvEBTfZilQVwWsg%3D%3D"; VariantName = "[No Variations]"
+Add component: Footprint Not Found SIRA58ADPT1RE3
+Add component: Footprint Not Found WSK25122L000FEA
+Added Pin To Net: NetName=BOOST Pin=D?-1
+Added Pin To Net: NetName=NetC26_2 Pin=D?-1
+Added Pin To Net: NetName=NetC28_2 Pin=D?-1
+Added Pin To Net: NetName=DRVCC Pin=D?-2
+Add Pin To Net: Unknown Pin: Pin M1-1
+Add Pin To Net: Unknown Pin: Pin M1-2
+Add Pin To Net: Unknown Pin: Pin M1-3
+Add Pin To Net: Unknown Pin: Pin M1-4
+Add Pin To Net: Unknown Pin: Pin M1-5
+Add Pin To Net: Unknown Pin: Pin M1-6
+Add Pin To Net: Unknown Pin: Pin M1-7
+Add Pin To Net: Unknown Pin: Pin M1-8
+Add Pin To Net: Unknown Pin: Pin M1-9
+Add Pin To Net: Unknown Pin: Pin M1-10
+Add Pin To Net: Unknown Pin: Pin M1-11
+Add Pin To Net: Unknown Pin: Pin R18-E1
+Add Pin To Net: Unknown Pin: Pin R18-E2
+Add Pin To Net: Unknown Pin: Pin R18-I1
+Add Pin To Net: Unknown Pin: Pin R18-I2
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetC?_2" already exists
+Added Pin To Net: NetName=NetD?_2 Pin=D?-2
+Added Pin To Net: NetName=NetD?_2 Pin=R13-1
+Added Pin To Net: NetName=NetD?_2 Pin=U4-11
+Added Net: Name=NetD?_2
+Add Net: Net with name "NetD?_2" already exists
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Added Member To Class: ClassName=U_DC_Boost Member=Component C? Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C? Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C? Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C? Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C? Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C? Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C? Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C? Capacitor
+Added Member To Class: ClassName=U_Charger Member=Component D? 1N4448HLP-7
+Added Member To Class: ClassName=U_Power Path Member=Component D? BAT46WJ,115
+Added Member To Class: ClassName=U_Power Path Member=Component D? BAT46WJ,115
+Add Class Member: Failed to add class member : Component M1 SIRA58ADP-T1-RE3
+Add Class Member: Failed to add class member : Component R18 WSK25122L000FEA
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor

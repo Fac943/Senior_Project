@@ -1,0 +1,151 @@
+Removed Member From Class: ClassName=U_DC_Boost Member=C34
+Removed Member From Class: ClassName=U_DC_Boost Member=C38
+Removed Member From Class: ClassName=U_DC_Boost Member=C42
+Removed Member From Class: ClassName=U_Charger Member=C55
+Removed Member From Class: ClassName=U_Charger Member=C56
+Removed Member From Class: ClassName=U_Charger Member=C60
+Removed Member From Class: ClassName=U_Charger Member=C62
+Removed Member From Class: ClassName=U_Charger Member=D5
+Removed Member From Class: ClassName=U_Charger Member=Q13
+Removed Member From Class: ClassName=U_DC_Boost Member=R21
+Removed Member From Class: ClassName=U_DC_Boost Member=R24
+Removed Member From Class: ClassName=U_DC_Boost Member=R25
+Removed Member From Class: ClassName=U_DC_Boost Member=R26
+Removed Member From Class: ClassName=U_Charger Member=R32
+Add component: Footprint Not Found CAPC3216X190N
+Add component: Footprint Not Found CAPC1608X87N
+Add component: Footprint Not Found CAPC2012X88N
+Add component: Footprint Not Found CAPC3216X190N
+Add component: Footprint Not Found CAPC3216X190N
+Added Component: Designator=C?(CAPAE1030X1280N)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://product.tdk.com/system/files/dam/doc/product/capacitor/aluminum-electrolytic/hybrid-polymer/data_sheet/20/30/db/aec/b40940.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "12.8mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "TDK"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "B40940A8127M000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "871-B40940A8127M000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/EPCOS-TDK/B40940A8127M000?qs=zW32dvEIR3vkKPlWSJE%2Frw%3D%3D"; VariantName = "[No Variations]"
+Add component: Footprint Not Found DIO_BAT46WJ,115
+Add component: Footprint Not Found DIO_BAT46WJ,115
+Add component: Footprint Not Found DESD3V3S1BL7B
+Add component: Footprint Not Found SIRA58ADPT1RE3
+Add component: Footprint Not Found WSK25122L000FEA
+Add component: Footprint Not Found LFCSP-UD (2x2)
+Add component: Footprint Not Found QFN-38_UHF_LIT
+Add Pin To Net: Unknown Pin: Pin C61-1
+Add Pin To Net: Unknown Pin: Pin C61-2
+Add Pin To Net: Unknown Pin: Pin C63-1
+Add Pin To Net: Unknown Pin: Pin C63-2
+Add Pin To Net: Unknown Pin: Pin C64-1
+Add Pin To Net: Unknown Pin: Pin C64-2
+Add Pin To Net: Unknown Pin: Pin C66-1
+Add Pin To Net: Unknown Pin: Pin C66-2
+Add Pin To Net: Unknown Pin: Pin C67-1
+Add Pin To Net: Unknown Pin: Pin C67-2
+Added Pin To Net: NetName=SYSTEM Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-2
+Add Pin To Net: Unknown Pin: Pin D2-1
+Add Pin To Net: Unknown Pin: Pin D2-2
+Add Pin To Net: Unknown Pin: Pin D3-1
+Add Pin To Net: Unknown Pin: Pin D3-2
+Add Pin To Net: Unknown Pin: Pin D4-1
+Add Pin To Net: Unknown Pin: Pin D4-2
+Add Pin To Net: Unknown Pin: Pin M1-1
+Add Pin To Net: Unknown Pin: Pin M1-2
+Add Pin To Net: Unknown Pin: Pin M1-3
+Add Pin To Net: Unknown Pin: Pin M1-4
+Add Pin To Net: Unknown Pin: Pin M1-5
+Add Pin To Net: Unknown Pin: Pin M1-6
+Add Pin To Net: Unknown Pin: Pin M1-7
+Add Pin To Net: Unknown Pin: Pin M1-8
+Add Pin To Net: Unknown Pin: Pin M1-9
+Add Pin To Net: Unknown Pin: Pin M1-10
+Add Pin To Net: Unknown Pin: Pin M1-11
+Add Pin To Net: Unknown Pin: Pin R18-E1
+Add Pin To Net: Unknown Pin: Pin R18-E2
+Add Pin To Net: Unknown Pin: Pin R18-I1
+Add Pin To Net: Unknown Pin: Pin R18-I2
+Add Pin To Net: Unknown Pin: Pin U3-1
+Add Pin To Net: Unknown Pin: Pin U3-3
+Add Pin To Net: Unknown Pin: Pin U3-4
+Add Pin To Net: Unknown Pin: Pin U3-6
+Add Pin To Net: Unknown Pin: Pin U3-7
+Add Pin To Net: Unknown Pin: Pin U5-2
+Add Pin To Net: Unknown Pin: Pin U5-3
+Add Pin To Net: Unknown Pin: Pin U5-4
+Add Pin To Net: Unknown Pin: Pin U5-5
+Add Pin To Net: Unknown Pin: Pin U5-6
+Add Pin To Net: Unknown Pin: Pin U5-7
+Add Pin To Net: Unknown Pin: Pin U5-8
+Add Pin To Net: Unknown Pin: Pin U5-9
+Add Pin To Net: Unknown Pin: Pin U5-10
+Add Pin To Net: Unknown Pin: Pin U5-11
+Add Pin To Net: Unknown Pin: Pin U5-12
+Add Pin To Net: Unknown Pin: Pin U5-13
+Add Pin To Net: Unknown Pin: Pin U5-14
+Add Pin To Net: Unknown Pin: Pin U5-15
+Add Pin To Net: Unknown Pin: Pin U5-16
+Add Pin To Net: Unknown Pin: Pin U5-17
+Add Pin To Net: Unknown Pin: Pin U5-18
+Add Pin To Net: Unknown Pin: Pin U5-19
+Add Pin To Net: Unknown Pin: Pin U5-20
+Add Pin To Net: Unknown Pin: Pin U5-21
+Add Pin To Net: Unknown Pin: Pin U5-22
+Add Pin To Net: Unknown Pin: Pin U5-23
+Add Pin To Net: Unknown Pin: Pin U5-24
+Add Pin To Net: Unknown Pin: Pin U5-25
+Add Pin To Net: Unknown Pin: Pin U5-26
+Add Pin To Net: Unknown Pin: Pin U5-27
+Add Pin To Net: Unknown Pin: Pin U5-28
+Add Pin To Net: Unknown Pin: Pin U5-29
+Add Pin To Net: Unknown Pin: Pin U5-30
+Add Pin To Net: Unknown Pin: Pin U5-31
+Add Pin To Net: Unknown Pin: Pin U5-32
+Add Pin To Net: Unknown Pin: Pin U5-33
+Add Pin To Net: Unknown Pin: Pin U5-34
+Add Pin To Net: Unknown Pin: Pin U5-35
+Add Pin To Net: Unknown Pin: Pin U5-36
+Add Pin To Net: Unknown Pin: Pin U5-37
+Add Pin To Net: Unknown Pin: Pin U5-38
+Add Pin To Net: Unknown Pin: Pin U5-39
+Added Member To Class: ClassName=U_Charger Member=Component C31 C1608X7R1C334K080AC
+Added Member To Class: ClassName=U_Charger Member=Component C32 C1005X5R1V105K050BC
+Added Member To Class: ClassName=U_Charger Member=Component C33 C1005X7R1H104K050BB
+Added Member To Class: ClassName=U_Charger Member=Component C35 C1005C0G1H102J050BA
+Added Member To Class: ClassName=U_Charger Member=Component C36 C1608C0G1H103J080AA
+Added Member To Class: ClassName=U_Charger Member=Component C37 C1608X7R1C224K080AC
+Added Member To Class: ClassName=U_Charger Member=Component C39 C2012C0G1H222J060AA
+Added Member To Class: ClassName=U_Charger Member=Component C41 Capacitor
+Added Member To Class: ClassName=U_Charger Member=Component C50 Capacitor
+Added Member To Class: ClassName=U_Charger Member=Component C52 C1005C0G1H102J050BA
+Added Member To Class: ClassName=U_DC_Boost Member=Component C53 EEHZS1V331P
+Added Member To Class: ClassName=U_DC_Boost Member=Component C54 EEHZS1V331P
+Added Member To Class: ClassName=U_DC_Boost Member=Component C57 22uF, 50V
+Added Member To Class: ClassName=U_DC_Boost Member=Component C58 22uF, 50V
+Added Member To Class: ClassName=U_DC_Boost Member=Component C59 330uF/35V
+Add Class Member: Failed to add class member : Component C61 470nF/50V
+Add Class Member: Failed to add class member : Component C63 270pF/50V
+Add Class Member: Failed to add class member : Component C64 120nF/50V
+Add Class Member: Failed to add class member : Component C66 470nF/50V
+Add Class Member: Failed to add class member : Component C67 470nF/50V
+Added Member To Class: ClassName=U_Charger Member=Component C? B40940A8127M000
+Add Class Member: Failed to add class member : Component D2 BAT46WJ,115
+Add Class Member: Failed to add class member : Component D3 BAT46WJ,115
+Add Class Member: Failed to add class member : Component D4 1N4448HLP-7
+Add Class Member: Failed to add class member : Component M1 SIRA58ADP-T1-RE3
+Added Member To Class: ClassName=U_Charger Member=Component Q9 SI7155DP-T1-GE3
+Added Member To Class: ClassName=U_Charger Member=Component Q10 SI7155DP-T1-GE3
+Add Class Member: Failed to add class member : Component R18 WSK25122L000FEA
+Added Member To Class: ClassName=U_Charger Member=Component R20 RC1206FR-0795K3L
+Added Member To Class: ClassName=U_Charger Member=Component R23 RC1206FR-0710KL
+Added Member To Class: ClassName=U_DC_Boost Member=Component R28 100
+Added Member To Class: ClassName=U_DC_Boost Member=Component R29 100
+Added Member To Class: ClassName=U_DC_Boost Member=Component R30 2.2
+Added Member To Class: ClassName=U_DC_Boost Member=Component R31 2.2
+Added Member To Class: ClassName=U_DC_Boost Member=Component R34 19.1k
+Added Member To Class: ClassName=U_DC_Boost Member=Component R36 49.9k
+Added Member To Class: ClassName=U_DC_Boost Member=Component R39 5.76k
+Added Member To Class: ClassName=U_DC_Boost Member=Component R40 118k
+Add Class Member: Failed to add class member : Component U3 3.3V, 200mA LDO
+Add Class Member: Failed to add class member : Component U5 LTC4015EUHF#PBF

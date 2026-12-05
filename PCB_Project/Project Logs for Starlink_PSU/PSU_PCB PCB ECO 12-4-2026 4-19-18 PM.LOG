@@ -1,0 +1,30 @@
+Removed Member From Class: ClassName=U_DC_Boost Member=D4
+Removed Member From Class: ClassName=U_Charger Member=Q14
+Added Member To Class: ClassName=U_Charger Member=Component C42 Capacitor
+Added Member To Class: ClassName=U_Charger Member=Component C43 Capacitor
+Added Member To Class: ClassName=U_Charger Member=Component C44 Capacitor
+Added Member To Class: ClassName=U_Charger Member=Component C45 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C54 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C55 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C56 330uF/35V
+Added Member To Class: ClassName=U_DC_Boost Member=Component C60 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C61 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C62 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C65 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component D5 STPS1H100A
+Added Member To Class: ClassName=U_Charger Member=Component Q9 SI7155DP-T1-GE3
+Added Member To Class: ClassName=U_Charger Member=Component Q11 SI7155DP-T1-GE3
+Added Member To Class: ClassName=U_DC_Boost Member=Component Q13 BSC027N06LS5
+Added Member To Class: ClassName=U_DC_Boost Member=Component R27 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R28 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R29 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R30 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R31 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R32 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R34 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R35 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R36 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R37 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R38 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R39 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R40 Resistor

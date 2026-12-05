@@ -1,0 +1,63 @@
+Added Component: Designator=Q?(SI7155DPT1GE3)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "SI7155DP-T1-GE3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/si7155dp-t1-ge3/vishay?region=nac"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://www.vishay.com/docs/75769/si7155dp.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "1.12mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Vishay"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "SI7155DP-T1-GE3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "78-SI7155DP-T1-GE3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Vishay-Siliconix/SI7155DP-T1-GE3?qs=r5DSvlrkXmLY6HWae3SWCg%3D%3D"; VariantName = "[No Variations]"
+Added Component: Designator=R?(WSK25122L000FEA)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "WSK25122L000FEA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/wsk25122l000fea/vishay.html?utm_currency=USD&region=nac"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://www.digikey.com/en/products/detail/vishay-dale/WSK25122L000FEA/13237510"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0.889mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Vishay"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "WSK25122L000FEA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "71-WSK25122L000FEA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Vishay-Dale/WSK25122L000FEA?qs=fncU5wK7Cm8km%2FihgqCoQQ%3D%3D"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=EXTERN_IN Pin=Q?-1
+Added Pin To Net: NetName=EXTERN_IN Pin=Q?-2
+Added Pin To Net: NetName=EXTERN_IN Pin=Q?-3
+Added Pin To Net: NetName=INFET Pin=Q?-4
+Added Pin To Net: NetName=M3_DRAIN Pin=Q?-5
+Added Pin To Net: NetName=M3_DRAIN Pin=Q?-6
+Added Pin To Net: NetName=M3_DRAIN Pin=Q?-7
+Added Pin To Net: NetName=M3_DRAIN Pin=Q?-8
+Added Pin To Net: NetName=M3_DRAIN Pin=Q?-9
+Added Pin To Net: NetName=M3_DRAIN Pin=Q?-10
+Added Pin To Net: NetName=M3_DRAIN Pin=Q?-11
+Added Pin To Net: NetName=CLN Pin=R?-E1
+Added Pin To Net: NetName=CLP Pin=R?-E2
+Added Pin To Net: NetName=SYSTEM Pin=R?-I1
+Added Pin To Net: NetName=M3_DRAIN Pin=R?-I2
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetD?_2" already exists
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Added Member To Class: ClassName=U_DC_Boost Member=Component C? Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C? Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C? Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C? Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C? Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C? Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C? Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C? Capacitor
+Added Member To Class: ClassName=U_Power Path Member=Component D? BAT46WJ,115
+Added Member To Class: ClassName=U_Charger Member=Component Q? SI7155DP-T1-GE3
+Added Member To Class: ClassName=U_Charger Member=Component R? WSK25122L000FEA
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor

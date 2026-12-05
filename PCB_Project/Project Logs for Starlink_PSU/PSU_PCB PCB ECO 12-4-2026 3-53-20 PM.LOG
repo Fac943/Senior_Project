@@ -1,0 +1,196 @@
+Removed Pin From Net: NetName=DC_Boosted Pin=C53-1
+Removed Pin From Net: NetName=DC_Boosted Pin=C54-1
+Removed Pin From Net: NetName=CAR_DC Pin=C54-2
+Removed Pin From Net: NetName=CAR_DC Pin=C55-1
+Removed Pin From Net: NetName=DC_Boosted Pin=C55-2
+Removed Pin From Net: NetName=CAR_DC Pin=C56-1
+Removed Pin From Net: NetName=DC_Boosted Pin=C56-2
+Removed Pin From Net: NetName=DC_Boosted Pin=C57-2
+Removed Pin From Net: NetName=DC_Boosted Pin=C58-2
+Removed Pin From Net: NetName=DC_Boosted Pin=C59-2
+Removed Pin From Net: NetName=DC_Boosted Pin=C62-1
+Removed Pin From Net: NetName=DC_Boosted Pin=C65-2
+Removed Pin From Net: NetName=DC_Boosted Pin=Q13-1
+Removed Pin From Net: NetName=DC_Boosted Pin=Q13-2
+Removed Pin From Net: NetName=DC_Boosted Pin=Q13-3
+Removed Pin From Net: NetName=CAR_DC Pin=R27-1
+Removed Pin From Net: NetName=NetL3_1 Pin=R27-2
+Removed Pin From Net: NetName=NetC60_1 Pin=R28-1
+Removed Pin From Net: NetName=CAR_DC Pin=R28-2
+Removed Pin From Net: NetName=NetC60_2 Pin=R29-1
+Removed Pin From Net: NetName=NetL3_1 Pin=R29-2
+Removed Pin From Net: NetName=NetQ12_4 Pin=R30-2
+Removed Pin From Net: NetName=NetQ13_4 Pin=R31-2
+Removed Pin From Net: NetName=COMP_AB Pin=R34-1
+Removed Pin From Net: NetName=NetC64_1 Pin=R34-2
+Removed Pin From Net: NetName=DC_Boosted Pin=R35-1
+Removed Pin From Net: NetName=UVLO_AB Pin=R36-1
+Removed Pin From Net: NetName=CAR_DC Pin=R36-2
+Removed Pin From Net: NetName=DC_Boosted Pin=R37-1
+Removed Pin From Net: NetName=DC_Boosted Pin=R38-1
+Removed Pin From Net: NetName=DC_Boosted Pin=R39-1
+Removed Pin From Net: NetName=UVLO_AB Pin=R39-2
+Removed Pin From Net: NetName=DC_Boosted Pin=R40-1
+Removed Pin From Net: NetName=DC_Boosted Pin=U6-2
+Removed Pin From Net: NetName=DC_Boosted Pin=U6-9
+Removed Pin From Net: NetName=DC_Boosted Pin=U6-15
+Removed Pin From Net: NetName=DC_Boosted Pin=U6-21
+Removed Member From Class: ClassName=U_DC_Boost Member=C54
+Removed Member From Class: ClassName=U_DC_Boost Member=C55
+Removed Member From Class: ClassName=U_DC_Boost Member=C56
+Removed Member From Class: ClassName=U_DC_Boost Member=C62
+Removed Member From Class: ClassName=U_DC_Boost Member=R27
+Removed Member From Class: ClassName=U_DC_Boost Member=R28
+Removed Member From Class: ClassName=U_DC_Boost Member=R29
+Removed Member From Class: ClassName=U_DC_Boost Member=R30
+Removed Member From Class: ClassName=U_DC_Boost Member=R31
+Removed Member From Class: ClassName=U_DC_Boost Member=R34
+Removed Member From Class: ClassName=U_DC_Boost Member=R36
+Removed Member From Class: ClassName=U_DC_Boost Member=R39
+Add component: Footprint Not Found CAPC3216X190N
+Add component: Footprint Not Found CAPC1608X87N
+Add component: Footprint Not Found CAPC2012X88N
+Add component: Footprint Not Found CAPC3216X190N
+Add component: Footprint Not Found CAPC3216X190N
+Added Component: Designator=C?(0805_CAP)
+Add component (AddParameter): Name = "Dielectric"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ESR"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Percent Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage"; Value = "35V"; VariantName = "[No Variations]"
+Added Component: Designator=C?(0805_CAP)
+Add component (AddParameter): Name = "Dielectric"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ESR"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Percent Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage"; Value = "35V"; VariantName = "[No Variations]"
+Added Component: Designator=C?(0805_CAP)
+Add component (AddParameter): Name = "Dielectric"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ESR"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Percent Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage"; Value = "35V"; VariantName = "[No Variations]"
+Add component: Footprint Not Found DIO_BAT46WJ,115
+Add component: Footprint Not Found DIO_BAT46WJ,115
+Add component: Footprint Not Found DESD3V3S1BL7B
+Add component: Footprint Not Found SIRA58ADPT1RE3
+Add component: Footprint Not Found WSK25122L000FEA
+Added Component: Designator=R?(0603_RES)
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "49.9k"; VariantName = "[No Variations]"
+Added Component: Designator=R?(0603_RES)
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2.2"; VariantName = "[No Variations]"
+Added Component: Designator=R?(0603_RES)
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "5.76k"; VariantName = "[No Variations]"
+Added Component: Designator=R?(0603_RES)
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100"; VariantName = "[No Variations]"
+Added Component: Designator=R?(0603_RES)
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "19.1k"; VariantName = "[No Variations]"
+Added Component: Designator=R?(0603_RES)
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2.2"; VariantName = "[No Variations]"
+Added Component: Designator=R?(1206_RES)
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2m"; VariantName = "[No Variations]"
+Added Component: Designator=R?(0603_RES)
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C53-1
+Added Pin To Net: NetName=GND Pin=C57-2
+Added Pin To Net: NetName=GND Pin=C58-2
+Added Pin To Net: NetName=GND Pin=C59-2
+Add Pin To Net: Unknown Pin: Pin C61-1
+Add Pin To Net: Unknown Pin: Pin C61-2
+Add Pin To Net: Unknown Pin: Pin C63-1
+Add Pin To Net: Unknown Pin: Pin C63-2
+Add Pin To Net: Unknown Pin: Pin C64-1
+Add Pin To Net: Unknown Pin: Pin C64-2
+Added Pin To Net: NetName=GND Pin=C65-2
+Add Pin To Net: Unknown Pin: Pin C66-1
+Add Pin To Net: Unknown Pin: Pin C66-2
+Add Pin To Net: Unknown Pin: Pin C67-1
+Add Pin To Net: Unknown Pin: Pin C67-2
+Added Pin To Net: NetName=CAR_DC Pin=C?-1
+Added Pin To Net: NetName=CAR_DC Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-2
+Added Pin To Net: NetName=GND Pin=C?-2
+Add Pin To Net: Unknown Pin: Pin D2-1
+Add Pin To Net: Unknown Pin: Pin D2-2
+Add Pin To Net: Unknown Pin: Pin D3-1
+Add Pin To Net: Unknown Pin: Pin D3-2
+Add Pin To Net: Unknown Pin: Pin D4-1
+Add Pin To Net: Unknown Pin: Pin D4-2
+Add Pin To Net: Unknown Pin: Pin M1-1
+Add Pin To Net: Unknown Pin: Pin M1-2
+Add Pin To Net: Unknown Pin: Pin M1-3
+Add Pin To Net: Unknown Pin: Pin M1-4
+Add Pin To Net: Unknown Pin: Pin M1-5
+Add Pin To Net: Unknown Pin: Pin M1-6
+Add Pin To Net: Unknown Pin: Pin M1-7
+Add Pin To Net: Unknown Pin: Pin M1-8
+Add Pin To Net: Unknown Pin: Pin M1-9
+Add Pin To Net: Unknown Pin: Pin M1-10
+Add Pin To Net: Unknown Pin: Pin M1-11
+Added Pin To Net: NetName=GND Pin=Q13-1
+Added Pin To Net: NetName=GND Pin=Q13-2
+Added Pin To Net: NetName=GND Pin=Q13-3
+Add Pin To Net: Unknown Pin: Pin R18-E1
+Add Pin To Net: Unknown Pin: Pin R18-E2
+Add Pin To Net: Unknown Pin: Pin R18-I1
+Add Pin To Net: Unknown Pin: Pin R18-I2
+Added Pin To Net: NetName=GND Pin=R35-1
+Added Pin To Net: NetName=GND Pin=R37-1
+Added Pin To Net: NetName=GND Pin=R38-1
+Added Pin To Net: NetName=GND Pin=R40-1
+Added Pin To Net: NetName=GND Pin=R?-1
+Added Pin To Net: NetName=NetC60_1 Pin=R?-1
+Added Pin To Net: NetName=NetC60_2 Pin=R?-1
+Added Pin To Net: NetName=NetC64_1 Pin=R?-1
+Added Pin To Net: NetName=NetL3_1 Pin=R?-1
+Added Pin To Net: NetName=UVLO_AB Pin=R?-1
+Added Pin To Net: NetName=CAR_DC Pin=R?-2
+Added Pin To Net: NetName=CAR_DC Pin=R?-2
+Added Pin To Net: NetName=CAR_DC Pin=R?-2
+Added Pin To Net: NetName=COMP_AB Pin=R?-2
+Added Pin To Net: NetName=NetL3_1 Pin=R?-2
+Added Pin To Net: NetName=NetQ12_4 Pin=R?-2
+Added Pin To Net: NetName=NetQ13_4 Pin=R?-2
+Added Pin To Net: NetName=UVLO_AB Pin=R?-2
+Added Pin To Net: NetName=GND Pin=U6-2
+Added Pin To Net: NetName=GND Pin=U6-9
+Added Pin To Net: NetName=GND Pin=U6-15
+Added Pin To Net: NetName=GND Pin=U6-21
+Added Pin To Net: NetName=NetC?_2 Pin=C?-2
+Added Pin To Net: NetName=NetC?_2 Pin=D5-2
+Added Pin To Net: NetName=NetC?_2 Pin=U6-17
+Added Net: Name=NetC?_2
+Added Pin To Net: NetName=NetR?_1 Pin=R?-1
+Added Pin To Net: NetName=NetR?_1 Pin=U6-19
+Added Net: Name=NetR?_1
+Add Net: Net with name "NetR?_1" already exists
+Add Class Member: Failed to add class member : Component C61 470nF/50V
+Add Class Member: Failed to add class member : Component C63 270pF/50V
+Add Class Member: Failed to add class member : Component C64 120nF/50V
+Add Class Member: Failed to add class member : Component C66 470nF/50V
+Add Class Member: Failed to add class member : Component C67 470nF/50V
+Added Member To Class: ClassName=U_DC_Boost Member=Component C? Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C? Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C? Capacitor
+Add Class Member: Failed to add class member : Component D2 BAT46WJ,115
+Add Class Member: Failed to add class member : Component D3 BAT46WJ,115
+Add Class Member: Failed to add class member : Component D4 1N4448HLP-7
+Add Class Member: Failed to add class member : Component M1 SIRA58ADP-T1-RE3
+Add Class Member: Failed to add class member : Component R18 WSK25122L000FEA
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R? Resistor

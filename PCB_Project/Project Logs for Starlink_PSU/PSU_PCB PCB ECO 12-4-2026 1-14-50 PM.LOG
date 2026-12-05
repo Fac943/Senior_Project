@@ -1,0 +1,307 @@
+Removed Pin From Net: NetName=GND Pin=C37-1
+Removed Pin From Net: NetName=GND Pin=C38-1
+Removed Pin From Net: NetName=GND Pin=C39-1
+Removed Pin From Net: NetName=GND Pin=C40-2
+Removed Pin From Net: NetName=GND Pin=C41-2
+Removed Pin From Net: NetName=GND Pin=C42-2
+Removed Pin From Net: NetName=GND Pin=C43-2
+Removed Pin From Net: NetName=GND Pin=C44-2
+Removed Pin From Net: NetName=DC_Boosted Pin=C45-1
+Removed Pin From Net: NetName=GND Pin=C45-2
+Removed Pin From Net: NetName=DC_Boosted Pin=C46-1
+Removed Pin From Net: NetName=GND Pin=C46-2
+Removed Pin From Net: NetName=DC_Boosted Pin=C47-1
+Removed Pin From Net: NetName=GND Pin=C47-2
+Removed Pin From Net: NetName=DC_Boosted Pin=C48-1
+Removed Pin From Net: NetName=GND Pin=C48-2
+Removed Pin From Net: NetName=DC_Boosted Pin=C49-1
+Removed Pin From Net: NetName=GND Pin=C49-2
+Removed Pin From Net: NetName=SW_A Pin=C51-1
+Removed Pin From Net: NetName=NetC51_2 Pin=C51-2
+Removed Pin From Net: NetName=GND Pin=C52-1
+Removed Pin From Net: NetName=COMP_AB Pin=C53-1
+Removed Pin From Net: NetName=NetC53_2 Pin=C53-2
+Removed Pin From Net: NetName=NetC54_1 Pin=C54-1
+Removed Pin From Net: NetName=NetC53_2 Pin=C54-2
+Removed Pin From Net: NetName=GND Pin=C55-2
+Removed Pin From Net: NetName=NetC56_2 Pin=C56-2
+Removed Pin From Net: NetName=SS_AB Pin=C57-2
+Removed Pin From Net: NetName=BATSENS Pin=C70-1
+Removed Pin From Net: NetName=GND Pin=C70-2
+Removed Pin From Net: NetName=BATSENS Pin=C71-1
+Removed Pin From Net: NetName=GND Pin=C71-2
+Removed Pin From Net: NetName=BATSENS Pin=F2-1_1
+Removed Pin From Net: NetName=BATSENS Pin=F2-1_2
+Removed Pin From Net: NetName=PACK+ Pin=F2-2_1
+Removed Pin From Net: NetName=PACK+ Pin=F2-2_2
+Removed Pin From Net: NetName=SW_A Pin=L2-2
+Removed Pin From Net: NetName=SW Pin=L3-1
+Removed Pin From Net: NetName=M4_DRAIN Pin=L3-2
+Removed Pin From Net: NetName=GND Pin=Q10-1
+Removed Pin From Net: NetName=GND Pin=Q10-2
+Removed Pin From Net: NetName=GND Pin=Q10-3
+Removed Pin From Net: NetName=GND Pin=Q102-1
+Removed Pin From Net: NetName=GND Pin=Q102-2
+Removed Pin From Net: NetName=GND Pin=Q102-3
+Removed Pin From Net: NetName=GND Pin=R26-1
+Removed Pin From Net: NetName=GND Pin=R28-1
+Removed Pin From Net: NetName=GND Pin=R29-1
+Removed Pin From Net: NetName=GND Pin=R30-1
+Removed Pin From Net: NetName=GND Pin=R31-1
+Removed Pin From Net: NetName=CAR_DC Pin=R38-2
+Removed Pin From Net: NetName=GND Pin=R41-1
+Removed Pin From Net: NetName=GND Pin=R42-1
+Removed Pin From Net: NetName=CAR_DC Pin=R103-1
+Removed Pin From Net: NetName=CAR_DC Pin=R106-1
+Removed Pin From Net: NetName=GND Pin=U5-2
+Removed Pin From Net: NetName=GND Pin=U5-9
+Removed Pin From Net: NetName=GND Pin=U5-15
+Removed Pin From Net: NetName=GND Pin=U5-21
+Removed Member From Class: ClassName=U_Charger Member=C38
+Removed Member From Class: ClassName=U_Charger Member=C40
+Removed Member From Class: ClassName=U_Charger Member=C41
+Removed Member From Class: ClassName=U_Charger Member=C42
+Removed Member From Class: ClassName=U_DC_Boost Member=C45
+Removed Member From Class: ClassName=U_DC_Boost Member=C46
+Removed Member From Class: ClassName=U_DC_Boost Member=C47
+Removed Member From Class: ClassName=U_DC_Boost Member=C48
+Removed Member From Class: ClassName=U_DC_Boost Member=C49
+Removed Member From Class: ClassName=U_Charger Member=C50
+Removed Member From Class: ClassName=U_Charger Member=C70
+Removed Member From Class: ClassName=U_Charger Member=C71
+Removed Member From Class: ClassName=U_DC_Boost Member=C104
+Removed Member From Class: ClassName=U_DC_Boost Member=D6
+Removed Member From Class: ClassName=U_Charger Member=F2
+Removed Member From Class: ClassName=U_DC_Boost Member=L2
+Removed Member From Class: ClassName=U_Charger Member=L3
+Removed Member From Class: ClassName=U_DC_Boost Member=Q101
+Removed Member From Class: ClassName=U_DC_Boost Member=Q102
+Removed Member From Class: ClassName=U_DC_Boost Member=R37
+Removed Member From Class: ClassName=U_DC_Boost Member=R38
+Removed Member From Class: ClassName=U_DC_Boost Member=R41
+Removed Member From Class: ClassName=U_DC_Boost Member=R42
+Removed Member From Class: ClassName=U_Charger Member=R101
+Removed Member From Class: ClassName=U_Charger Member=R102
+Removed Member From Class: ClassName=U_DC_Boost Member=R103
+Removed Member From Class: ClassName=U_DC_Boost Member=R104
+Removed Member From Class: ClassName=U_DC_Boost Member=R105
+Removed Member From Class: ClassName=U_DC_Boost Member=R106
+Add component: Footprint Not Found CAPC3216X190N
+Add component: Footprint Not Found CAPC1608X87N
+Add component: Footprint Not Found CAPC2012X88N
+Add component: Footprint Not Found CAPC3216X190N
+Add component: Footprint Not Found CAPC3216X190N
+Add component: Footprint Not Found CAPAE1030X1280N
+Added Component: Designator=C?(0805_CAP)
+Add component (AddParameter): Name = "Dielectric"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ESR"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Percent Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage"; Value = "50V"; VariantName = "[No Variations]"
+Added Component: Designator=C?(0805_CAP)
+Add component (AddParameter): Name = "Dielectric"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ESR"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Percent Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage"; Value = "50V"; VariantName = "[No Variations]"
+Add component: Footprint Not Found DIO_BAT46WJ,115
+Add component: Footprint Not Found DIO_BAT46WJ,115
+Add component: Footprint Not Found DESD3V3S1BL7B
+Added Component: Designator=F?(FUSC6127X294N)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "0451020.MRL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/0451020-mrl/littelfuse.html?utm_currency=USD&region=asia"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://m.littelfuse.com/~/media/electronics/datasheets/fuses/littelfuse_fuse_451_453_datasheet.pdf.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "2.94mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "LITTELFUSE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "0451020.MRL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "576-0451020.MRL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Littelfuse/0451020.MRL?qs=ZaMXuU%252B6JZZbQqgd%2F3uvYw%3D%3D"; VariantName = "[No Variations]"
+Added Component: Designator=L?(INDPM135125X650N)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://www.bourns.com/docs/Product-Datasheets/SRP1265CC.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "6.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Bourns"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "SRP1265CC-6R8M"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "652-SRP1265CC-6R8M"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Bourns/SRP1265CC-6R8M?qs=1Kr7Jg1SGW%2FcDr5qVCP9xg%3D%3D"; VariantName = "[No Variations]"
+Added Component: Designator=L?(SRP1770TA220M)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "SRP1770TA-220M"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/srp1770ta-220m/bourns?utm_currency=USD&region=nac"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://datasheet.datasheetarchive.com/originals/distributors/DKDS-12/225126.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Bourns"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "SRP1770TA-220M"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "652-SRP1770TA-220M"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Bourns/SRP1770TA-220M?qs=P%2FbxraXw5h18%252BrxQXbN4GQ%3D%3D"; VariantName = "[No Variations]"
+Add component: Footprint Not Found QFN-38_UHF_LIT
+Add component: Footprint Not Found SIRA58ADPT1RE3
+Add component: Footprint Not Found SIRA58ADPT1RE3
+Add component: Footprint Not Found SIRA58ADPT1RE3
+Add component: Footprint Not Found WSK25122L000FEA
+Add component: Footprint Not Found LFCSP-UD (2x2)
+Added Pin To Net: NetName=DC_Boosted Pin=C38-1
+Added Pin To Net: NetName=DC_Boosted Pin=C39-1
+Added Pin To Net: NetName=DC_Boosted Pin=C40-2
+Added Pin To Net: NetName=DC_Boosted Pin=C41-2
+Added Pin To Net: NetName=DC_Boosted Pin=C42-2
+Added Pin To Net: NetName=DC_Boosted Pin=C43-2
+Added Pin To Net: NetName=DC_Boosted Pin=C44-2
+Added Pin To Net: NetName=SW_A Pin=C51-1
+Added Pin To Net: NetName=SYSM5 Pin=C51-1
+Added Pin To Net: NetName=NetC51_2 Pin=C51-2
+Added Pin To Net: NetName=SYSTEM Pin=C51-2
+Added Pin To Net: NetName=DC_Boosted Pin=C52-1
+Added Pin To Net: NetName=CCREFP Pin=C53-1
+Added Pin To Net: NetName=COMP_AB Pin=C53-1
+Added Pin To Net: NetName=CCREFM Pin=C53-2
+Added Pin To Net: NetName=NetC53_2 Pin=C53-2
+Added Pin To Net: NetName=NetC54_1 Pin=C54-1
+Added Pin To Net: NetName=SYSTEM Pin=C54-1
+Added Pin To Net: NetName=GND Pin=C54-2
+Added Pin To Net: NetName=NetC53_2 Pin=C54-2
+Added Pin To Net: NetName=DC_Boosted Pin=C55-2
+Added Pin To Net: NetName=DC_Boosted Pin=C56-1
+Added Pin To Net: NetName=NetC56_2 Pin=C56-2
+Added Pin To Net: NetName=VC Pin=C56-2
+Added Pin To Net: NetName=DC_Boosted Pin=C57-1
+Added Pin To Net: NetName=NetC57_2 Pin=C57-2
+Added Pin To Net: NetName=SS_AB Pin=C57-2
+Add Pin To Net: Unknown Pin: Pin C65-1
+Add Pin To Net: Unknown Pin: Pin C65-2
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=BATSENS Pin=C?-2
+Added Pin To Net: NetName=BATSENS Pin=C?-2
+Add Pin To Net: Unknown Pin: Pin D2-1
+Add Pin To Net: Unknown Pin: Pin D2-2
+Add Pin To Net: Unknown Pin: Pin D3-1
+Add Pin To Net: Unknown Pin: Pin D3-2
+Add Pin To Net: Unknown Pin: Pin D5-1
+Add Pin To Net: Unknown Pin: Pin D5-2
+Added Pin To Net: NetName=BATSENS Pin=F?-1
+Added Pin To Net: NetName=PACK+ Pin=F?-2
+Added Pin To Net: NetName=SW Pin=L?-1
+Added Pin To Net: NetName=M4_DRAIN Pin=L?-2
+Added Pin To Net: NetName=SW_A Pin=L?-2
+Add Pin To Net: Unknown Pin: Pin LTC1-2
+Add Pin To Net: Unknown Pin: Pin LTC1-3
+Add Pin To Net: Unknown Pin: Pin LTC1-4
+Add Pin To Net: Unknown Pin: Pin LTC1-5
+Add Pin To Net: Unknown Pin: Pin LTC1-6
+Add Pin To Net: Unknown Pin: Pin LTC1-7
+Add Pin To Net: Unknown Pin: Pin LTC1-8
+Add Pin To Net: Unknown Pin: Pin LTC1-9
+Add Pin To Net: Unknown Pin: Pin LTC1-10
+Add Pin To Net: Unknown Pin: Pin LTC1-11
+Add Pin To Net: Unknown Pin: Pin LTC1-12
+Add Pin To Net: Unknown Pin: Pin LTC1-13
+Add Pin To Net: Unknown Pin: Pin LTC1-14
+Add Pin To Net: Unknown Pin: Pin LTC1-15
+Add Pin To Net: Unknown Pin: Pin LTC1-16
+Add Pin To Net: Unknown Pin: Pin LTC1-17
+Add Pin To Net: Unknown Pin: Pin LTC1-18
+Add Pin To Net: Unknown Pin: Pin LTC1-19
+Add Pin To Net: Unknown Pin: Pin LTC1-20
+Add Pin To Net: Unknown Pin: Pin LTC1-21
+Add Pin To Net: Unknown Pin: Pin LTC1-22
+Add Pin To Net: Unknown Pin: Pin LTC1-23
+Add Pin To Net: Unknown Pin: Pin LTC1-24
+Add Pin To Net: Unknown Pin: Pin LTC1-25
+Add Pin To Net: Unknown Pin: Pin LTC1-26
+Add Pin To Net: Unknown Pin: Pin LTC1-27
+Add Pin To Net: Unknown Pin: Pin LTC1-28
+Add Pin To Net: Unknown Pin: Pin LTC1-29
+Add Pin To Net: Unknown Pin: Pin LTC1-30
+Add Pin To Net: Unknown Pin: Pin LTC1-31
+Add Pin To Net: Unknown Pin: Pin LTC1-32
+Add Pin To Net: Unknown Pin: Pin LTC1-33
+Add Pin To Net: Unknown Pin: Pin LTC1-34
+Add Pin To Net: Unknown Pin: Pin LTC1-35
+Add Pin To Net: Unknown Pin: Pin LTC1-36
+Add Pin To Net: Unknown Pin: Pin LTC1-37
+Add Pin To Net: Unknown Pin: Pin LTC1-38
+Add Pin To Net: Unknown Pin: Pin LTC1-39
+Add Pin To Net: Unknown Pin: Pin M1-1
+Add Pin To Net: Unknown Pin: Pin M1-2
+Add Pin To Net: Unknown Pin: Pin M1-3
+Add Pin To Net: Unknown Pin: Pin M1-4
+Add Pin To Net: Unknown Pin: Pin M1-5
+Add Pin To Net: Unknown Pin: Pin M1-6
+Add Pin To Net: Unknown Pin: Pin M1-7
+Add Pin To Net: Unknown Pin: Pin M1-8
+Add Pin To Net: Unknown Pin: Pin M1-9
+Add Pin To Net: Unknown Pin: Pin M1-10
+Add Pin To Net: Unknown Pin: Pin M1-11
+Add Pin To Net: Unknown Pin: Pin M3-1
+Add Pin To Net: Unknown Pin: Pin M3-2
+Add Pin To Net: Unknown Pin: Pin M3-3
+Add Pin To Net: Unknown Pin: Pin M3-4
+Add Pin To Net: Unknown Pin: Pin M3-5
+Add Pin To Net: Unknown Pin: Pin M3-6
+Add Pin To Net: Unknown Pin: Pin M3-7
+Add Pin To Net: Unknown Pin: Pin M3-8
+Add Pin To Net: Unknown Pin: Pin M3-9
+Add Pin To Net: Unknown Pin: Pin M3-10
+Add Pin To Net: Unknown Pin: Pin M3-11
+Add Pin To Net: Unknown Pin: Pin M4-1
+Add Pin To Net: Unknown Pin: Pin M4-2
+Add Pin To Net: Unknown Pin: Pin M4-3
+Add Pin To Net: Unknown Pin: Pin M4-4
+Add Pin To Net: Unknown Pin: Pin M4-5
+Add Pin To Net: Unknown Pin: Pin M4-6
+Add Pin To Net: Unknown Pin: Pin M4-7
+Add Pin To Net: Unknown Pin: Pin M4-8
+Add Pin To Net: Unknown Pin: Pin M4-9
+Add Pin To Net: Unknown Pin: Pin M4-10
+Add Pin To Net: Unknown Pin: Pin M4-11
+Added Pin To Net: NetName=DC_Boosted Pin=Q10-1
+Added Pin To Net: NetName=DC_Boosted Pin=Q10-2
+Added Pin To Net: NetName=DC_Boosted Pin=Q10-3
+Added Pin To Net: NetName=DC_Boosted Pin=R26-1
+Added Pin To Net: NetName=DC_Boosted Pin=R28-1
+Added Pin To Net: NetName=DC_Boosted Pin=R29-1
+Added Pin To Net: NetName=DC_Boosted Pin=R30-1
+Added Pin To Net: NetName=DC_Boosted Pin=R31-1
+Add Pin To Net: Unknown Pin: Pin R32-E1
+Add Pin To Net: Unknown Pin: Pin R32-E2
+Add Pin To Net: Unknown Pin: Pin R32-I1
+Add Pin To Net: Unknown Pin: Pin R32-I2
+Add Pin To Net: Unknown Pin: Pin U3-1
+Add Pin To Net: Unknown Pin: Pin U3-3
+Add Pin To Net: Unknown Pin: Pin U3-4
+Add Pin To Net: Unknown Pin: Pin U3-6
+Add Pin To Net: Unknown Pin: Pin U3-7
+Added Pin To Net: NetName=DC_Boosted Pin=U5-2
+Added Pin To Net: NetName=DC_Boosted Pin=U5-9
+Added Pin To Net: NetName=DC_Boosted Pin=U5-15
+Added Pin To Net: NetName=DC_Boosted Pin=U5-21
+Added Pin To Net: NetName=NetL?_1 Pin=L?-1
+Added Pin To Net: NetName=NetL?_1 Pin=R18-2
+Added Pin To Net: NetName=NetL?_1 Pin=R102-2
+Added Net: Name=NetL?_1
+Added Member To Class: ClassName=U_Charger Member=Component C31 Capacitor
+Added Member To Class: ClassName=U_Charger Member=Component C32 Capacitor
+Added Member To Class: ClassName=U_Charger Member=Component C33 Capacitor
+Added Member To Class: ClassName=U_Charger Member=Component C34 Capacitor
+Added Member To Class: ClassName=U_Charger Member=Component C35 Capacitor
+Added Member To Class: ClassName=U_Charger Member=Component C36 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C43 22uF, 50V
+Add Class Member: Failed to add class member : Component C65 B40940A8127M000
+Added Member To Class: ClassName=U_Charger Member=Component C? Capacitor
+Added Member To Class: ClassName=U_Charger Member=Component C? Capacitor
+Add Class Member: Failed to add class member : Component D2 BAT46WJ,115
+Add Class Member: Failed to add class member : Component D3 BAT46WJ,115
+Add Class Member: Failed to add class member : Component D5 1N4448HLP-7
+Added Member To Class: ClassName=U_Charger Member=Component F? 0451020.MRL
+Added Member To Class: ClassName=U_Charger Member=Component L? SRP1265CC-6R8M
+Added Member To Class: ClassName=U_DC_Boost Member=Component L? SRP1770TA-220M
+Add Class Member: Failed to add class member : Component LTC1 LTC4015EUHF#PBF
+Add Class Member: Failed to add class member : Component M1 SIRA58ADP-T1-RE3
+Add Class Member: Failed to add class member : Component M3 SIRA58ADP-T1-RE3
+Add Class Member: Failed to add class member : Component M4 SIRA58ADP-T1-RE3
+Added Member To Class: ClassName=U_Charger Member=Component R19 RC1206FR-0710KL
+Added Member To Class: ClassName=U_Charger Member=Component R20 RC1206FR-0710KL
+Add Class Member: Failed to add class member : Component R32 WSK25122L000FEA
+Added Member To Class: ClassName=U_Charger Member=Component R36 RC1206FR-0710KL
+Add Class Member: Failed to add class member : Component U3 3.3V, 200mA LDO
+Added Rule: Name=Schematic Supply Nets_3
