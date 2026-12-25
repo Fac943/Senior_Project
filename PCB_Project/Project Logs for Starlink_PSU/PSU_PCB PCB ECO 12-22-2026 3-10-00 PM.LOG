@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=ACDC_24V Pin=J1-4
+Removed Pin From Net: NetName=ACDC_24V Pin=J1-5
+Removed Pin From Net: NetName=ACDC_24V Pin=J1-6
+Added Pin To Net: NetName=UVLO_AB Pin=J1-4
+Added Pin To Net: NetName=UVLO_AB Pin=J1-5
+Added Pin To Net: NetName=UVLO_AB Pin=J1-6

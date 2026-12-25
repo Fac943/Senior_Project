@@ -1,0 +1,14 @@
+Removed Pin From Net: NetName=UVLO_AB Pin=C60-1
+Removed Pin From Net: NetName=DC_Boosted Pin=C60-2
+Removed Pin From Net: NetName=UVLO_AB Pin=C61-1
+Removed Pin From Net: NetName=DC_Boosted Pin=C61-2
+Added Member To Class: ClassName=U_DC_Boost Member=Component C53 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C56 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C58 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C59 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C62 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C63 100pF/50V
+Added Member To Class: ClassName=U_DC_Boost Member=Component C66 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C67 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R29 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R31 Resistor

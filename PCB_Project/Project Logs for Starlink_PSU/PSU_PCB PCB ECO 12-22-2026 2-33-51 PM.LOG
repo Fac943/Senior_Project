@@ -1,0 +1,8 @@
+Change Component Footprint: Designator=C58 Old Footprint=0603_CAP New Footprint=1210_CAP
+Added Component: Designator=C?(0603_CAP)
+Add component (AddParameter): Name = "Dielectric"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ESR"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Percent Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10u"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage"; Value = "16V"; VariantName = "[No Variations]"
+Added Member To Class: ClassName=U_LV_Conversion Member=Component C? Capacitor

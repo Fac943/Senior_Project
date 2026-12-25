@@ -1,0 +1,84 @@
+Removed Pin From Net: NetName=DC_Boosted Pin=C57-1
+Removed Pin From Net: NetName=GND Pin=C57-2
+Removed Pin From Net: NetName=DC_Boosted Pin=C58-1
+Removed Pin From Net: NetName=GND Pin=C58-2
+Removed Member From Class: ClassName=U_DC_Boost Member=C57
+Removed Member From Class: ClassName=U_Charger Member=Q14
+Change Component Footprint: Designator=C58 Old Footprint=FP-C5750-250-0_4-IPC_C New Footprint=0603_CAP
+Change Component Comment : Designator=C58 Old Comment=22uF, 50V New Comment=Capacitor
+Change Managed Component Library Link : Designator=C58 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID= Old ItemGUID=692AE723-0F8D-4CF6-933C-82B26275B0D0 New ItemGUID= Old RevisionGUID=F75BDD20-E881-4449-97FA-D1C76269C381 New RevisionGUID=
+Change component parameters: Designator = "C58" ("C58"); Footprint = "FP-C5750-250-0_4-IPC_C"; UniqueID = "\DHDRXUFD\KQJDZYCH" ("\DHDRXUFD\KQJDZYCH")
+Change component parameters (AddParameter): Name = "Dielectric"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ESR"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Percent Tolerance"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "22u"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage"; Value = "35V"; VariantName = "[No Variations]"
+Added Component: Designator=C67(0603_CAP)
+Add component (AddParameter): Name = "Dielectric"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ESR"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Percent Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22u"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage"; Value = "35V"; VariantName = "[No Variations]"
+Added Component: Designator=C?(0603_CAP)
+Add component (AddParameter): Name = "Dielectric"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ESR"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Percent Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10u"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage"; Value = "16V"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C1-2
+Added Pin To Net: NetName=GND Pin=C2-2
+Added Pin To Net: NetName=GND Pin=C3-2
+Added Pin To Net: NetName=GND Pin=C4-2
+Added Pin To Net: NetName=GND Pin=C5-2
+Added Pin To Net: NetName=GND Pin=C6-2
+Added Pin To Net: NetName=GND Pin=C7-2
+Added Pin To Net: NetName=GND Pin=C8-2
+Added Pin To Net: NetName=GND Pin=C9-2
+Added Pin To Net: NetName=GND Pin=C10-2
+Added Pin To Net: NetName=GND Pin=C11-2
+Added Pin To Net: NetName=GND Pin=C12-1
+Added Pin To Net: NetName=GND Pin=C58-1
+Added Pin To Net: NetName=DC_Boosted Pin=C58-2
+Added Pin To Net: NetName=GND Pin=C67-1
+Added Pin To Net: NetName=DC_Boosted Pin=C67-2
+Added Pin To Net: NetName=GND Pin=R3-1
+Added Pin To Net: NetName=GND Pin=R7-1
+Added Pin To Net: NetName=GND Pin=U1-12
+Added Pin To Net: NetName=GND Pin=U1-18
+Added Pin To Net: NetName=GND Pin=U1-31
+Added Pin To Net: NetName=GND Pin=U1-47
+Added Pin To Net: NetName=GND Pin=U1-63
+Added Pin To Net: NetName=GND Pin=X1-3
+Added Pin To Net: NetName=GND Pin=X1-5
+Added Pin To Net: NetName=GND Pin=Y1-2
+Added Pin To Net: NetName=GND Pin=Y1-4
+Added Member To Class: ClassName=U_LV_Conversion Member=Component C23 GRT31CR6YA106KE01L
+Added Member To Class: ClassName=U_Charger Member=Component C42 Capacitor
+Added Member To Class: ClassName=U_Charger Member=Component C43 Capacitor
+Added Member To Class: ClassName=U_Charger Member=Component C44 Capacitor
+Added Member To Class: ClassName=U_Charger Member=Component C45 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C54 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C55 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C56 330uF/35V
+Added Member To Class: ClassName=U_DC_Boost Member=Component C60 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C62 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C65 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C67 Capacitor
+Added Member To Class: ClassName=U_LV_Conversion Member=Component C? Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component D5 STPS1H100A
+Added Member To Class: ClassName=U_Charger Member=Component Q9 SI7155DP-T1-GE3
+Added Member To Class: ClassName=U_Charger Member=Component Q11 SI7155DP-T1-GE3
+Added Member To Class: ClassName=U_DC_Boost Member=Component Q13 BSC027N06LS5
+Added Member To Class: ClassName=U_DC_Boost Member=Component R27 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R28 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R29 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R30 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R31 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R32 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R34 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R35 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R36 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R37 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R38 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R39 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R40 Resistor
