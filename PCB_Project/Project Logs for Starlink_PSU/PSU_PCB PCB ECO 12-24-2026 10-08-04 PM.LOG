@@ -1,0 +1,64 @@
+Removed Pin From Net: NetName=NetC27_1 Pin=C27-1
+Removed Pin From Net: NetName=NetC27_1 Pin=U4-14
+Removed Member From Class: ClassName=U_MCU Member=R12
+Removed Member From Class: ClassName=U_LV_Conversion Member=R13
+Removed Member From Class: ClassName=U_MCU Member=R13
+Removed Member From Class: ClassName=U_Charger Member=R35
+Removed Member From Class: ClassName=U_Charger Member=R38
+Removed Member From Class: ClassName=U_Charger Member=R39
+Removed Member From Class: ClassName=U_Charger Member=R43
+Removed Member From Class: ClassName=U_Power Path Member=R43
+Removed Member From Class: ClassName=U_Charger Member=R46
+Change Net Name : Old Net Name=DC_Boosted New Net Name=CAR_DC_IN
+Change Net Name : Old Net Name=NetC27_1 New Net Name=NetQ1_1
+Change Net Name : Old Net Name=NetC29_1 New Net Name=VS2
+Change Net Name : Old Net Name=NetD2_2 New Net Name=ACDC_G
+Change Net Name : Old Net Name=NetD3_2 New Net Name=CAR_DC_G
+Change Net Name : Old Net Name=NetR16_1 New Net Name=ACDC_FB
+Change Net Name : Old Net Name=NetR18_1 New Net Name=CAR_DC_FB
+Added Pin To Net: NetName=VS1 Pin=C27-1
+Added Pin To Net: NetName=VS1 Pin=U4-14
+Added Net: Name=VS1
+Added Member To Class: ClassName=U_LV_Conversion Member=Component C20 GRT31CR6YA106KE01L
+Added Member To Class: ClassName=U_LV_Conversion Member=Component C21 GRT31CR6YA106KE01L
+Added Member To Class: ClassName=U_Charger Member=Component C31 C2012C0G1H222J060AA
+Added Member To Class: ClassName=U_Charger Member=Component C32 Capacitor
+Added Member To Class: ClassName=U_Charger Member=Component C35 B40940A8127M000
+Added Member To Class: ClassName=U_Charger Member=Component C37 C1608X7R1C334K080AC
+Added Member To Class: ClassName=U_Charger Member=Component C38 C1005X7R1H104K050BB
+Added Member To Class: ClassName=U_Charger Member=Component C40 C1608X7R1C334K080AC
+Added Member To Class: ClassName=U_Charger Member=Component C44 C1608X7R1C474K080AC
+Added Member To Class: ClassName=U_Charger Member=Component C45 Capacitor
+Added Member To Class: ClassName=U_Charger Member=Component C46 Capacitor
+Added Member To Class: ClassName=U_Charger Member=Component C47 C1608X7R1C334K080AC
+Added Member To Class: ClassName=U_Charger Member=Component C49 C1005X7R1H104K050BB
+Added Member To Class: ClassName=U_Charger Member=Component C50 C1608C0G1H103J080AA
+Added Member To Class: ClassName=U_Charger Member=Component C52 C1608X7R1A225K080AC
+Added Member To Class: ClassName=U_DC_Boost Member=Component C53 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C55 EEHZS1V331P
+Added Member To Class: ClassName=U_DC_Boost Member=Component C59 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C62 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C65 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C66 Capacitor
+Added Member To Class: ClassName=U_MCU Member=Component R5 Resistor
+Added Member To Class: ClassName=U_MCU Member=Component R6 Resistor
+Added Member To Class: ClassName=U_MCU Member=Component R8 Resistor
+Added Member To Class: ClassName=U_MCU Member=Component R9 Resistor
+Added Member To Class: ClassName=U_LV_Conversion Member=Component R10 KTR03EZPJ1R0
+Added Member To Class: ClassName=U_LV_Conversion Member=Component R11 AC0603FR-0718K2L
+Added Member To Class: ClassName=U_Power Path Member=Component R14 ERA3AEB202V
+Added Member To Class: ClassName=U_Power Path Member=Component R19 CRCW060352K3FKEA
+Added Member To Class: ClassName=U_Charger Member=Component R20 WSK25122L000FEA
+Added Member To Class: ClassName=U_Charger Member=Component R22 RC1206FR-0710KL
+Added Member To Class: ClassName=U_Charger Member=Component R24 RC1206FR-0710KL
+Added Member To Class: ClassName=U_Charger Member=Component R25 RC1206FR-0710KL
+Added Member To Class: ClassName=U_Charger Member=Component R27 RC1206FR-0710KL
+Added Member To Class: ClassName=U_Charger Member=Component R28 RC1206FR-0710KL
+Added Member To Class: ClassName=U_Charger Member=Component R30 RC1206FR-0710KL
+Added Member To Class: ClassName=U_Charger Member=Component R32 RC1206FR-0710KL
+Added Member To Class: ClassName=U_DC_Boost Member=Component R33 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R34 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R36 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R37 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R40 Resistor
+Added Member To Class: ClassName=PSU_Top Member=Component X2 1969729-2
