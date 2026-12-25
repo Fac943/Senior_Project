@@ -1,0 +1,9 @@
+# Altium Designer temporary and backup files
+History/
+__Previews/
+Project Logs for */
+*.log
+*.PrjPcbStructure
+*.SchDocPreview
+*.PcbDocPreview
+~$*
