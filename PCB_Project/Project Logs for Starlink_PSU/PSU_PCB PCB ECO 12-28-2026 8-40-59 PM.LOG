@@ -1,0 +1,12 @@
+Removed Pin From Net: NetName=NetC40_1 Pin=C41-2
+Removed Pin From Net: NetName=NetC47_1 Pin=C48-1
+Added Pin To Net: NetName=CL_N Pin=C41-1
+Added Pin To Net: NetName=CL_P Pin=C41-2
+Added Pin To Net: NetName=CS_P Pin=C48-1
+Added Pin To Net: NetName=CS_N Pin=C48-2
+Added Pin To Net: NetName=NetR20_E1 Pin=R20-E1
+Added Pin To Net: NetName=NetR20_E1 Pin=R25-2
+Added Net: Name=NetR20_E1
+Added Pin To Net: NetName=NetR26_E2 Pin=R26-E2
+Added Pin To Net: NetName=NetR26_E2 Pin=R28-2
+Added Net: Name=NetR26_E2

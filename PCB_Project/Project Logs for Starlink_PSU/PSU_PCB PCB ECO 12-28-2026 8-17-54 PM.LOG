@@ -1,0 +1,25 @@
+Removed Pin From Net: NetName=CSN Pin=R28-1
+Removed Pin From Net: NetName=CSN Pin=U5-19
+Change Component Footprint: Designator=R29 Old Footprint=RESC3116X65X40ML10T20 New Footprint=0603_RES
+Change Component Comment : Designator=R29 Old Comment=RC1206FR-0710KL New Comment=Resistor
+Change Managed Component Library Link : Designator=R29 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID= Old ItemGUID=A0CD2AE5-682A-4040-B4E0-41C83870979B New ItemGUID= Old RevisionGUID=3363B304-D870-4C39-A4F8-DCA955933520 New RevisionGUID=
+Change component parameters: Designator = "R29" ("R29"); Footprint = "RESC3116X65X40ML10T20"; UniqueID = "\ZIRKHIUM\CZMNPWKW" ("\ZIRKHIUM\CZMNPWKW")
+Change component parameters (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Change Net Name : Old Net Name=CSP New Net Name=CS_P
+Added Pin To Net: NetName=CS_N Pin=R28-1
+Added Pin To Net: NetName=CS_N Pin=U5-19
+Added Net: Name=CS_N
+Added Differential Pair: Name=CS
+Added Member To Class: ClassName=U_LV_Conversion Member=Component C18 GRT31CR6YA106KE01L
+Added Member To Class: ClassName=U_LV_Conversion Member=Component C19 GRT31CR6YA106KE01L
+Added Member To Class: ClassName=U_LV_Conversion Member=Component C23 GRM188R6YA475ME15D
+Added Member To Class: ClassName=U_DC_Boost Member=Component C56 100pF/50V
+Added Member To Class: ClassName=U_DC_Boost Member=Component C59 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component C61 Capacitor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R35 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R38 RCS06033R00FKEA
+Added Member To Class: ClassName=U_DC_Boost Member=Component R40 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R42 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R43 Resistor
+Added Member To Class: ClassName=U_DC_Boost Member=Component R46 Resistor
